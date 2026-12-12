@@ -173,6 +173,7 @@
   </script>
 
 
+
 <script>
 const nomStation = new URLSearchParams(window.location.search)
   .get("nom");
@@ -180,11 +181,12 @@ const nomStation = new URLSearchParams(window.location.search)
 const estTignes = nomStation &&
   nomStation.trim().toLowerCase() === "tignes";
 
-if (!estTignes) {
-  document.getElementById("enneigement-tignes").hidden = true;
-  document.getElementById("ouvertures-tignes").hidden = true;
+if (estTignes) {
+  document.getElementById("enneigement-tignes").hidden = false;
+  document.getElementById("ouvertures-tignes").hidden = false;
 }
 </script>
+
 
 </body>
 </html>
