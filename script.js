@@ -41,11 +41,16 @@ stations.forEach(station => {
   const carte = document.createElement("article");
   carte.className = "station";
 
-  carte.innerHTML = `
-    <h3>${station.nom}</h3>
-    <p>${station.departement}</p>
-    <p>Informations météo et neige à venir.</p>
-  `;
+  
+carte.innerHTML = `
+  <h3>${station.nom}</h3>
+  <p>${station.departement}</p>
+  <p>Découvrez les informations de cette station.</p>
+  <a href="station.html?nom=${encodeURIComponent(station.nom)}&departement=${encodeURIComponent(station.departement)}">
+    Voir la fiche →
+  </a>
+`;
+
 
   liste.appendChild(carte);
 });
