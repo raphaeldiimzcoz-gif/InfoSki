@@ -231,13 +231,12 @@ const nomStation = new URLSearchParams(window.location.search)
   .get("nom");
 
 const estTignes = nomStation?.trim().toLowerCase() === "tignes";
-const estChamrousse = nomStation?.trim().toLowerCase() === "chamrousse";
+const estChamrousseOuvertures = nomStation?.trim().toLowerCase() === "chamrousse";
 
 document.getElementById("enneigement-tignes").hidden = !estTignes;
 document.getElementById("ouvertures-tignes").hidden = !estTignes;
-document.getElementById("ouvertures-chamrousse").hidden = !estChamrousse;
-console.log("Chamrousse :", estChamrousse);
-document.getElementById("enneigement-chamrousse").hidden = !estChamrousse;
+document.getElementById("ouvertures-chamrousse").hidden = !estChamrousseOuvertures;
+document.getElementById("enneigement-chamrousse").hidden = !estChamrousseOuvertures;
 </script>
 
 
