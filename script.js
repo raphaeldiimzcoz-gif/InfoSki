@@ -49,3 +49,15 @@ stations.forEach(station => {
 
   liste.appendChild(carte);
 });
+
+const recherche = document.getElementById("recherche");
+
+recherche.addEventListener("input", () => {
+  const terme = recherche.value.toLowerCase().trim();
+
+  document.querySelectorAll(".station").forEach(carte => {
+    const nom = carte.querySelector("h3").textContent.toLowerCase();
+
+    carte.style.display = nom.includes(terme) ? "block" : "none";
+  });
+});
