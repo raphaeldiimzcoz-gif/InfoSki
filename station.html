@@ -106,7 +106,17 @@
     document.getElementById("departement").textContent = departement;
     document.title = nom + " - InfoSki";
 
-    const meteo = document.getElementById("meteo");
+    
+const meteoTignes = document.getElementById("meteo");
+const meteoChamrousse = document.getElementById("meteo-chamrousse");
+
+const estChamrousse = nom.trim().toLowerCase() === "chamrousse";
+
+meteoTignes.hidden = estChamrousse;
+meteoChamrousse.hidden = !estChamrousse;
+
+const meteo = estChamrousse ? meteoChamrousse : meteoTignes;
+
 
    
 const stations = {
