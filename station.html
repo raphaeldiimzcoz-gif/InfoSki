@@ -7,16 +7,6 @@
   <title>Station - InfoSki</title>
   <link rel="stylesheet" href="style.css">
 </head>
-  
-<script>
-const parametres = new URLSearchParams(window.location.search);
-const nomStation = parametres.get("nom");
-
-if (nomStation !== "Tignes") {
-  document.getElementById("enneigement-tignes").style.display = "none";
-  document.getElementById("ouvertures-tignes").style.display = "none";
-}
-</script>
 
 <body>
 
@@ -181,6 +171,16 @@ if (nomStation !== "Tignes") {
 
     chargerMeteo();
   </script>
+
+<script>
+const parametres = new URLSearchParams(window.location.search);
+const nomStation = parametres.get("nom");
+
+if (nomStation !== "Tignes") {
+  document.getElementById("enneigement-tignes").style.display = "none";
+  document.getElementById("ouvertures-tignes").style.display = "none";
+}
+</script>
 
 </body>
 </html>
