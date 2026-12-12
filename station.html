@@ -183,16 +183,19 @@
 
 
 
+
 <script>
 const nomStation = new URLSearchParams(window.location.search)
   .get("nom");
 
-const estTignes = nomStation &&
-  nomStation.trim().toLowerCase() === "tignes";
+const estTignes = nomStation?.trim().toLowerCase() === "tignes";
+const estChamrousse = nomStation?.trim().toLowerCase() === "chamrousse";
 
 document.getElementById("enneigement-tignes").hidden = !estTignes;
 document.getElementById("ouvertures-tignes").hidden = !estTignes;
+document.getElementById("ouvertures-chamrousse").hidden = !estChamrousse;
 </script>
+
 
 
 
