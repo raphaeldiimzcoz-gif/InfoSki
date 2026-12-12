@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Station - InfoSki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">🎿 InfoSki</div>
+    <nav>
+      <a href="index.html">Accueil</a>
+    </nav>
+  </header>
+
+  <main class="stations">
+    <h1 id="nom-station">Station</h1>
+    <p id="departement"></p>
+
+    <div class="grid">
+      <article class="station">
+        <h3>❄️ Enneigement</h3>
+        <p>Données à venir</p>
+      </article>
+
+      <article class="station">
+        <h3>🌤️ Météo</h3>
+        <p>Données à venir</p>
+      </article>
+
+      <article class="station">
+        <h3>🎿 Pistes ouvertes</h3>
+        <p>Données à venir</p>
+      </article>
+
+      <article class="station">
+        <h3>🚠 Remontées mécaniques</h3>
+        <p>Données à venir</p>
+      </article>
+
+      <article class="station">
+        <h3>📷 Webcams</h3>
+        <p>Webcams à venir</p>
+      </article>
+
+      <article class="station">
+        <h3>🗺️ Plan des pistes</h3>
+        <p>Plan à venir</p>
+      </article>
+    </div>
+
+    <p style="margin-top:30px">
+      <a href="index.html">← Retour aux stations</a>
+    </p>
+  </main>
+
+  <script>
+    const parametres = new URLSearchParams(window.location.search);
+    const nom = parametres.get("nom") || "Station";
+    const departement = parametres.get("departement") || "";
+
+    document.getElementById("nom-station").textContent = nom;
+    document.getElementById("departement").textContent = departement;
+    document.title = nom + " - InfoSki";
+  </script>
+
+</body>
+</html>
