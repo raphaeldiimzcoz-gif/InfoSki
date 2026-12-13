@@ -270,6 +270,17 @@
     Voir les ouvertures en direct
   </a>
 </article>
+    <article class="station" id="webcams-valdisere" hidden>
+  <h3>📷 Webcams de Val d'Isère</h3>
+  <p>Consultez les images en direct du village et du domaine skiable.</p>
+
+  <p>
+    <a href="https://www.valdisere.com/live/webcams/"
+       target="_blank" rel="noopener">
+      Voir toutes les webcams officielles
+    </a>
+  </p>
+</article>
 
   </div>
   <article class="station" id="plan-chamrousse" hidden>
@@ -317,6 +328,7 @@ document.getElementById("plan-tignes").hidden = !estTignes;
 
   const estValDisere = nomNormalise === "val d'isère";
 document.getElementById("ouvertures-valdisere").hidden = !estValDisere;
+document.getElementById("webcams-valdisere").hidden = !estValDisere;
 
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
