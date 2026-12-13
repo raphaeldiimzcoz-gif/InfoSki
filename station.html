@@ -338,6 +338,30 @@
     Voir le plan officiel des pistes
   </a>
 </article>
+  <article class="station" id="ouvertures-laplagne" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de La Plagne</h3>
+
+  <p>
+    Consultez en direct les pistes ouvertes et fermées
+    ainsi que l'état des remontées mécaniques.
+  </p>
+
+  <iframe
+    src="https://ouvertures.la-plagne.com/"
+    title="Ouvertures des pistes de La Plagne"
+    width="100%"
+    height="900"
+    style="border: none;"
+    loading="lazy">
+  </iframe>
+
+  <p>
+    <a href="https://ouvertures.la-plagne.com/"
+       target="_blank" rel="noopener">
+      Consulter les ouvertures officielles
+    </a>
+  </p>
+</article>
 
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -380,8 +404,10 @@ document.getElementById("plan-valdisere").hidden = !estValDisere;
 document.getElementById("ouvertures-lesarcs").hidden = !estLesArcs;
 document.getElementById("webcams-lesarcs").hidden = !estLesArcs;
   document.getElementById("plan-lesarcs").hidden = !estLesArcs;
-  
 
+  const estLaPlagne = nomNormalise === "la plagne";
+document.getElementById("ouvertures-laplagne").hidden = !estLaPlagne;
+  
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
 document.getElementById("ouvertures-2alpes").hidden = !est2Alpes;
