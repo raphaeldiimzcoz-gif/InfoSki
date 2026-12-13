@@ -10,266 +10,226 @@
 
 <body>
 
-  <header>
-    <div class="logo">🎿 InfoSki</div>
-    <nav><a href="index.html">Accueil</a></nav>
-  </header>
+<header>
+  <div class="logo">🎿 InfoSki</div>
+  <nav><a href="index.html">Accueil</a></nav>
+</header>
 
-  <main class="stations">
-    <h1 id="nom-station">Station</h1>
-    <p id="departement"></p>
+<main class="stations">
+  <h1 id="nom-station">Station</h1>
+  <p id="departement"></p>
 
-    <div class="grid">
+  <div class="grid">
 
-<article class="station" id="enneigement-tignes" hidden>
-  <h3>❄️ Enneigement de Tignes</h3>
-  <p>Consultez les informations officielles sur :</p>
-  <ul>
-    <li>La hauteur de neige à Tignes Lac</li>
-    <li>La hauteur de neige à la Grande Motte</li>
-    <li>La dernière chute de neige</li>
-    <li>Le cumul de neige de la saison</li>
-  </ul>
-  <a href="https://www.tignes.net/meteo-tignes" target="_blank" rel="noopener">
-    Voir le bulletin officiel
-  </a>
-</article>
+    <article class="station">
+      <h3>🌤️ Météo actuelle</h3>
+      <div id="meteo">Chargement de la météo...</div>
+    </article>
 
-<article class="station">
-  <h3>🌤️ Météo actuelle</h3>
-  <div id="meteo">Chargement de la météo...</div>
-  <div id="meteo-chamrousse" hidden>
-    Chargement de la météo de Chamrousse...
+    <article class="station" id="enneigement-tignes" hidden>
+      <h3>❄️ Enneigement de Tignes</h3>
+      <p>Consultez les informations officielles :</p>
+      <ul>
+        <li>Hauteur de neige à Tignes Lac</li>
+        <li>Hauteur de neige à la Grande Motte</li>
+        <li>Dernière chute de neige</li>
+        <li>Cumul de neige de la saison</li>
+      </ul>
+      <a href="https://www.tignes.net/meteo-tignes"
+         target="_blank" rel="noopener">
+        Voir le bulletin officiel
+      </a>
+    </article>
+
+    <article class="station" id="enneigement-chamrousse" hidden>
+      <h3>❄️ Enneigement de Chamrousse</h3>
+      <p>Consultez le bulletin neige officiel.</p>
+      <a href="https://www.chamrousse.com/prevision-meteo.html"
+         target="_blank" rel="noopener">
+        Voir le bulletin neige officiel
+      </a>
+    </article>
+
+    <article class="station" id="ouvertures-tignes" hidden>
+      <h3>🎿 Ouvertures des pistes de Tignes</h3>
+      <iframe
+        src="https://www.tignes.net/ski/domaine-skiable/ouvertures-temps-reel"
+        title="Ouvertures des pistes de Tignes"
+        width="100%"
+        height="800"
+        style="border:none;"
+        loading="lazy">
+      </iframe>
+      <p>
+        <a href="https://www.tignes.net/ski/domaine-skiable/ouvertures-temps-reel"
+           target="_blank" rel="noopener">
+          Ouvrir la page officielle
+        </a>
+      </p>
+    </article>
+
+    <article class="station" id="ouvertures-chamrousse" hidden>
+      <h3>🎿 Ouvertures des pistes de Chamrousse</h3>
+      <iframe
+        src="https://www.chamrousse.com/ouverture-alpin-piste-remontee.html"
+        title="Ouvertures des pistes de Chamrousse"
+        width="100%"
+        height="800"
+        style="border:none;"
+        loading="lazy">
+      </iframe>
+      <p>
+        <a href="https://www.chamrousse.com/ouverture-alpin-piste-remontee.html"
+           target="_blank" rel="noopener">
+          Voir les ouvertures officielles
+        </a>
+      </p>
+    </article>
+
+    <article class="station" id="webcams-tignes" hidden>
+      <h3>📷 Webcams de Tignes</h3>
+      <p>Consultez les webcams en direct de la station.</p>
+      <a href="https://www.tignes.net/webcams"
+         target="_blank" rel="noopener">
+        Voir les webcams de Tignes
+      </a>
+    </article>
+
+    <article class="station" id="webcams-chamrousse" hidden>
+      <h3>📷 Webcams de Chamrousse</h3>
+      <p>Consultez les webcams en direct de la station.</p>
+      <a href="https://www.chamrousse.com/webcams.html"
+         target="_blank" rel="noopener">
+        Voir les webcams de Chamrousse
+      </a>
+    </article>
+
+    <article class="station">
+      <h3>🗺️ Plan des pistes</h3>
+      <p>Plan des pistes à venir.</p>
+    </article>
+
   </div>
-</article>
 
-  
-
-<article class="station" id="enneigement-chamrousse" hidden>
-  <h3>❄️ Enneigement de Chamrousse</h3>
-  <p>Consultez le bulletin neige officiel de Chamrousse.</p>
-  <a href="https://www.chamrousse.com/prevision-meteo.html"
-     target="_blank" rel="noopener">
-    Voir le bulletin neige officiel
-  </a>
-</article>
-
-
-<article class="station" id="ouvertures-chamrousse" hidden>
-  <h3>🎿 Ouvertures des pistes de Chamrousse</h3>
-
-  <iframe
-    src="https://www.chamrousse.com/ouverture-alpin-piste-remontee.html"
-    title="Ouvertures des pistes de Chamrousse"
-    width="100%"
-    height="800"
-    style="border: none;"
-    loading="lazy">
-  </iframe>
-
-  <p>
-    <a href="https://www.chamrousse.com/ouverture-alpin-piste-remontee.html"
-       target="_blank" rel="noopener">
-      Voir les ouvertures officielles
-    </a>
+  <p style="margin-top:30px">
+    <a href="index.html">← Retour aux stations</a>
   </p>
-</article>
+</main>
 
-
-<article class="station" id="ouvertures-tignes" hidden>
-  <h3>🎿 Ouvertures des pistes en direct</h3>
-  <iframe
-    src="https://www.tignes.net/ski/domaine-skiable/ouvertures-temps-reel"
-    title="Ouvertures des pistes et remontées de Tignes"
-    width="100%"
-    height="800"
-    style="border: none;"
-    loading="lazy">
-  </iframe>
-  <p>
-    <a href="https://www.tignes.net/ski/domaine-skiable/ouvertures-temps-reel" target="_blank">
-      Ouvrir la page officielle
-    </a>
-  </p>
-</article>
-
-
-
-      <article class="station">
-        <h3>📷 Webcams</h3>
-        <p>Webcams à venir</p>
-      </article>
-
-      <article class="station">
-        <h3>🗺️ Plan des pistes</h3>
-        <p>Plan à venir</p>
-      </article>
-
-    </div>
-
-    <p style="margin-top:30px">
-      <a href="index.html">← Retour aux stations</a>
-    </p>
-  </main>
-
-  <footer>
-    <p>© 2026 InfoSki</p>
-  </footer>
-
-  <script>
-    const parametres = new URLSearchParams(window.location.search);
-    const nom = parametres.get("nom") || "Station";
-    const departement = parametres.get("departement") || "";
-
-    document.getElementById("nom-station").textContent = nom;
-    document.getElementById("departement").textContent = departement;
-    document.title = nom + " - InfoSki";
-
-    
-const meteoTignes = document.getElementById("meteo");
-const meteoChamrousse = document.getElementById("meteo-chamrousse");
-
-const estChamrousse = nom.trim().toLowerCase() === "chamrousse";
-
-meteoTignes.hidden = estChamrousse;
-meteoChamrousse.hidden = !estChamrousse;
-
-const meteo = estChamrousse ? meteoChamrousse : meteoTignes;
-
-
-   
-const stations = {
-  "Tignes": {
-    latitude: 45.468,
-    longitude: 6.906
-  },
-  "Chamrousse": {
-    latitude: 45.127,
-    longitude: 5.878
-  }
-};
-
-
-    const position = stations[nom];
-
-    function descriptionMeteo(code) {
-      const descriptions = {
-        0: "Ciel dégagé",
-        1: "Principalement dégagé",
-        2: "Partiellement nuageux",
-        3: "Couvert",
-        45: "Brouillard",
-        48: "Brouillard givrant",
-        51: "Bruine légère",
-        53: "Bruine modérée",
-        55: "Bruine forte",
-        61: "Pluie légère",
-        63: "Pluie modérée",
-        65: "Pluie forte",
-        71: "Neige légère",
-        73: "Neige modérée",
-        75: "Neige forte",
-        77: "Grains de neige",
-        80: "Averses légères",
-        81: "Averses modérées",
-        82: "Fortes averses",
-        85: "Averses de neige légères",
-        86: "Fortes averses de neige",
-        95: "Orage",
-        96: "Orage avec grêle légère",
-        99: "Orage avec forte grêle"
-      };
-
-      return descriptions[code] || "Conditions météo variables";
-    }
-
-    async function chargerMeteo() {
-      if (!position) {
-        meteo.textContent = "Les données météo de cette station seront ajoutées prochainement.";
-        return;
-      }
-
-      try {
-        const url = `https://api.open-meteo.com/v1/forecast?latitude=${position.latitude}&longitude=${position.longitude}&current=temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,snowfall,weather_code,wind_speed_10m&timezone=Europe%2FParis`;
-
-        const reponse = await fetch(url);
-
-        if (!reponse.ok) {
-          throw new Error("Erreur météo");
-        }
-
-        const donnees = await reponse.json();
-        const actuel = donnees.current;
-
-        const date = new Date(actuel.time).toLocaleString("fr-FR");
-
-        meteo.innerHTML = `
-          <p><strong>${descriptionMeteo(actuel.weather_code)}</strong></p>
-          <p>🌡️ Température : ${actuel.temperature_2m} °C</p>
-          <p>🥶 Ressenti : ${actuel.apparent_temperature} °C</p>
-          <p>💨 Vent : ${actuel.wind_speed_10m} km/h</p>
-          <p>💧 Humidité : ${actuel.relative_humidity_2m} %</p>
-          <p>🌨️ Chute de neige récente : ${actuel.snowfall} cm</p>
-          <p>🌧️ Précipitations : ${actuel.precipitation} mm</p>
-          <p><small>Données météo du modèle Open-Meteo</small></p>
-          <p><small>Heure des données : ${date}</small></p>
-        `;
-
-      } catch (erreur) {
-        meteo.textContent = "Impossible de charger la météo. Réessayez plus tard.";
-      }
-    }
-
-    chargerMeteo();
-  </script>
-
-
-
-
-<article class="station" id="webcams-tignes">
-  <h3>📷 Webcams de Tignes</h3>
-  <p>Consultez les webcams en direct de Tignes.</p>
-  <a href="https://www.tignes.net/webcams"
-     target="_blank" rel="noopener">
-    Voir les webcams de Tignes
-  </a>
-</article>
-
-<article class="station" id="webcams-chamrousse">
-  <h3>📷 Webcams de Chamrousse</h3>
-  <p>Consultez les webcams en direct de Chamrousse.</p>
-  <a href="https://www.chamrousse.com/webcams.html"
-     target="_blank" rel="noopener">
-    Voir les webcams de Chamrousse
-  </a>
-</article>
+<footer>
+  <p>© 2026 InfoSki</p>
+</footer>
 
 <script>
-const nomStation = new URLSearchParams(window.location.search)
-  .get("nom");
+  const parametres = new URLSearchParams(window.location.search);
+  const nom = parametres.get("nom") || "Station";
+  const departement = parametres.get("departement") || "";
 
-const estTignes = nomStation?.trim().toLowerCase() === "tignes";
-const estChamrousseOuvertures = nomStation?.trim().toLowerCase() === "chamrousse";
+  const nomNormalise = nom.trim().toLowerCase();
 
-document.getElementById("enneigement-tignes").hidden = !estTignes;
-document.getElementById("ouvertures-tignes").hidden = !estTignes;
-document.getElementById("ouvertures-chamrousse").hidden = !estChamrousseOuvertures;
-document.getElementById("enneigement-chamrousse").hidden = !estChamrousseOuvertures;
-document.getElementById("webcams-tignes").hidden = false;
-  console.log("Nom de station :", nomStation);
-console.log("Bloc webcam Tignes :", document.getElementById("webcams-tignes"));
-console.log("Affichage webcam Tignes :", document.getElementById("webcams-tignes").hidden);
-document.getElementById("webcams-chamrousse").hidden = false;
-  console.log("Nom de station :", nomStation);
-console.log("Bloc webcam Chamrousse :", document.getElementById("webcams-chamrousse"));
-console.log("Affichage webcam :", document.getElementById("webcams-chamrousse").hidden);
-  
+  document.getElementById("nom-station").textContent = nom;
+  document.getElementById("departement").textContent = departement;
+  document.title = nom + " - InfoSki";
 
+  const estTignes = nomNormalise === "tignes";
+  const estChamrousse = nomNormalise === "chamrousse";
 
+  // Affichage des rubriques selon la station
+  document.getElementById("enneigement-tignes").hidden = !estTignes;
+  document.getElementById("ouvertures-tignes").hidden = !estTignes;
+  document.getElementById("webcams-tignes").hidden = !estTignes;
+
+  document.getElementById("enneigement-chamrousse").hidden = !estChamrousse;
+  document.getElementById("ouvertures-chamrousse").hidden = !estChamrousse;
+  document.getElementById("webcams-chamrousse").hidden = !estChamrousse;
+
+  // Coordonnées météo
+  const stations = {
+    "tignes": {
+      latitude: 45.468,
+      longitude: 6.906
+    },
+    "chamrousse": {
+      latitude: 45.127,
+      longitude: 5.878
+    }
+  };
+
+  const position = stations[nomNormalise];
+  const meteo = document.getElementById("meteo");
+
+  function descriptionMeteo(code) {
+    const descriptions = {
+      0: "Ciel dégagé",
+      1: "Principalement dégagé",
+      2: "Partiellement nuageux",
+      3: "Couvert",
+      45: "Brouillard",
+      48: "Brouillard givrant",
+      51: "Bruine légère",
+      53: "Bruine modérée",
+      55: "Bruine forte",
+      61: "Pluie légère",
+      63: "Pluie modérée",
+      65: "Pluie forte",
+      71: "Neige légère",
+      73: "Neige modérée",
+      75: "Neige forte",
+      77: "Grains de neige",
+      80: "Averses légères",
+      81: "Averses modérées",
+      82: "Fortes averses",
+      85: "Averses de neige légères",
+      86: "Fortes averses de neige",
+      95: "Orage",
+      96: "Orage avec grêle légère",
+      99: "Orage avec forte grêle"
+    };
+
+    return descriptions[code] || "Conditions météo variables";
+  }
+
+  async function chargerMeteo() {
+    if (!position) {
+      meteo.textContent =
+        "Les données météo de cette station seront ajoutées prochainement.";
+      return;
+    }
+
+    try {
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${position.latitude}&longitude=${position.longitude}&current=temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,snowfall,weather_code,wind_speed_10m&timezone=Europe%2FParis`;
+
+      const reponse = await fetch(url);
+
+      if (!reponse.ok) {
+        throw new Error("Erreur météo");
+      }
+
+      const donnees = await reponse.json();
+      const actuel = donnees.current;
+      const date = new Date(actuel.time).toLocaleString("fr-FR");
+
+      meteo.innerHTML = `
+        <p><strong>${descriptionMeteo(actuel.weather_code)}</strong></p>
+        <p>🌡️ Température : ${actuel.temperature_2m} °C</p>
+        <p>🥶 Ressenti : ${actuel.apparent_temperature} °C</p>
+        <p>💨 Vent : ${actuel.wind_speed_10m} km/h</p>
+        <p>💧 Humidité : ${actuel.relative_humidity_2m} %</p>
+        <p>🌨️ Chute de neige récente : ${actuel.snowfall} cm</p>
+        <p>🌧️ Précipitations : ${actuel.precipitation} mm</p>
+        <p><small>Source : Open-Meteo</small></p>
+        <p><small>Heure des données : ${date}</small></p>
+      `;
+
+    } catch (erreur) {
+      meteo.textContent =
+        "Impossible de charger la météo. Réessayez plus tard.";
+      console.error("Erreur météo :", erreur);
+    }
+  }
+
+  chargerMeteo();
 </script>
-
-
-
 
 </body>
 </html>
