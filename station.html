@@ -389,6 +389,36 @@
   </a>
 </article>
 
+  <article class="station" id="ouvertures-valthorens" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de Val Thorens</h3>
+
+  <p>
+    Consultez en temps réel les pistes ouvertes et fermées
+    ainsi que l'état des remontées mécaniques.
+  </p>
+
+  <a href="https://www.valthorens.com/infos-neige/"
+     target="_blank" rel="noopener">
+    Voir les ouvertures officielles
+  </a>
+</article>
+  <article class="station" id="webcams-valthorens" hidden>
+  <h3>📷 Webcams de Val Thorens</h3>
+  <p>Consultez les images des différents secteurs de la station.</p>
+  <a href="https://www.valthorens.com/webcams/"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams officielles
+  </a>
+</article>
+  <article class="station" id="plan-valthorens" hidden>
+  <h3>🗺️ Plan des pistes de Val Thorens</h3>
+  <p>Consultez le plan officiel des pistes de Val Thorens et Orelle pour la saison 2026-2027.</p>
+  <a href="https://ski.valthorens.com/plans-et-horaires/"
+     target="_blank" rel="noopener">
+    Voir le plan officiel des pistes
+  </a>
+</article>
+
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
   </p>
@@ -435,6 +465,11 @@ document.getElementById("webcams-lesarcs").hidden = !estLesArcs;
 document.getElementById("ouvertures-laplagne").hidden = !estLaPlagne;
 document.getElementById("webcams-laplagne").hidden = !estLaPlagne;
 document.getElementById("plan-laplagne").hidden = !estLaPlagne;
+
+  const estValThorens = nomNormalise === "val thorens";
+document.getElementById("ouvertures-valthorens").hidden = !estValThorens;
+document.getElementById("webcams-valthorens").hidden = !estValThorens;
+document.getElementById("plan-valthorens").hidden = !estValThorens;
   
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
