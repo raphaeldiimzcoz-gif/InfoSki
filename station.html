@@ -490,6 +490,30 @@
     Voir le plan officiel des pistes
   </a>
 </article>
+  <article class="station" id="ouvertures-lessaisies" hidden>
+  <h3>🎿 Pistes et remontées mécaniques des Saisies</h3>
+  <p>Consultez les pistes ouvertes et fermées ainsi que l'état des remontées mécaniques.</p>
+  <a href="https://www.lessaisies.com/"
+     target="_blank" rel="noopener">
+    Consulter le site officiel de la station
+  </a>
+</article>
+  <article class="station" id="webcams-lessaisies" hidden>
+  <h3>📷 Webcams des Saisies</h3>
+  <p>Consultez les images en direct du centre station, des pistes et des sommets.</p>
+  <a href="https://www.lessaisies.com/webcams/"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams officielles
+  </a>
+</article>
+  <article class="station" id="plan-lessaisies" hidden>
+  <h3>🗺️ Plan des pistes des Saisies</h3>
+  <p>Consultez les plans officiels du domaine alpin et de l'Espace Diamant.</p>
+  <a href="https://www.lessaisies.com/plans-station-et-pistes/"
+     target="_blank" rel="noopener">
+    Voir les plans officiels
+  </a>
+</article>
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
   </p>
@@ -556,6 +580,11 @@ document.getElementById("plan-courchevel").hidden = !estCourchevel;
 document.getElementById("ouvertures-menuires").hidden = !estLesMenuires;
 document.getElementById("webcams-menuires").hidden = !estLesMenuires;
 document.getElementById("plan-menuires").hidden = !estLesMenuires;
+
+  const estLesSaisies = nomNormalise === "les saisies";
+document.getElementById("ouvertures-lessaisies").hidden = !estLesSaisies;
+document.getElementById("webcams-lessaisies").hidden = !estLesSaisies;
+document.getElementById("plan-lessaisies").hidden = !estLesSaisies;
   
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
