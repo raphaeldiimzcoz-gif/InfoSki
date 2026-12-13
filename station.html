@@ -123,6 +123,16 @@
     </a>
   </p>
 </article>
+    <article class="station" id="webcams-7laux" hidden>
+  <h3>📷 Webcams des 7 Laux</h3>
+  <p>Consultez les images en direct des secteurs Prapoutel, Pipay et Le Pleynet.</p>
+  <p>
+    <a href="https://www.les7laux.com/hiver/"
+       target="_blank" rel="noopener">
+      Voir les webcams officielles
+    </a>
+  </p>
+</article>
 
     
     <article class="station" id="enneigement-chamrousse" hidden>
@@ -284,6 +294,7 @@ document.getElementById("plan-2alpes").hidden = !est2Alpes;
 const est7Laux = nom.trim().toLowerCase() === "les 7 laux";
 document.getElementById("enneigement-7laux").hidden = !est7Laux;
 document.getElementById("ouvertures-7laux").hidden = !est7Laux;
+document.getElementById("webcams-7laux").hidden = !est7Laux;
 
 document.getElementById("enneigement-chamrousse").hidden = !estChamrousse;
 document.getElementById("ouvertures-chamrousse").hidden = !estChamrousse;
