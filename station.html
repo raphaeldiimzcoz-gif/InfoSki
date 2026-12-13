@@ -315,6 +315,19 @@
     Voir les ouvertures officielles
   </a>
 </article>
+  <article class="station" id="webcams-lesarcs" hidden>
+  <h3>📷 Webcams des Arcs</h3>
+
+  <p>
+    Consultez les images en direct d'Arc 1600,
+    Arc 1800, Arc 1950, Arc 2000 et des sommets.
+  </p>
+
+  <a href="https://www.lesarcs.com/fr/livecams-et-webcams"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams officielles
+  </a>
+</article>
 
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -355,6 +368,7 @@ document.getElementById("plan-valdisere").hidden = !estValDisere;
 
   const estLesArcs = nomNormalise === "les arcs";
 document.getElementById("ouvertures-lesarcs").hidden = !estLesArcs;
+document.getElementById("webcams-lesarcs").hidden = !estLesArcs;
 
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
