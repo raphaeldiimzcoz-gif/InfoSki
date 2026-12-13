@@ -176,16 +176,20 @@ console.log("Tignes détecté :", estTignes);
   document.getElementById("plan-chamrousse").hidden = !estChamrousse;
 
   // Coordonnées météo
-  const stations = {
-    "tignes": {
-      latitude: 45.468,
-      longitude: 6.906
-    },
-    "chamrousse": {
-      latitude: 45.127,
-      longitude: 5.878
-    }
-  };
+ const stations = {
+  "tignes": {
+    latitude: 45.468,
+    longitude: 6.906
+  },
+  "chamrousse": {
+    latitude: 45.127,
+    longitude: 5.878
+  },
+  "les 2 alpes": {
+    latitude: 45.007553,
+    longitude: 6.121801
+  }
+};
 
   const position = stations[nomNormalise];
   const meteo = document.getElementById("meteo");
