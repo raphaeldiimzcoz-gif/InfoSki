@@ -328,6 +328,16 @@
     Voir toutes les webcams officielles
   </a>
 </article>
+  <article class="station" id="plan-lesarcs" hidden>
+  <h3>🗺️ Plan des pistes des Arcs</h3>
+
+  <p>Consultez et téléchargez le plan officiel du domaine skiable.</p>
+
+  <a href="https://www.lesarcs.com/fr/documentations-brochures"
+     target="_blank" rel="noopener">
+    Voir le plan officiel des pistes
+  </a>
+</article>
 
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -369,6 +379,8 @@ document.getElementById("plan-valdisere").hidden = !estValDisere;
   const estLesArcs = nomNormalise === "les arcs";
 document.getElementById("ouvertures-lesarcs").hidden = !estLesArcs;
 document.getElementById("webcams-lesarcs").hidden = !estLesArcs;
+  document.getElementById("plan-lesarcs").hidden = !estLesArcs;
+  
 
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
