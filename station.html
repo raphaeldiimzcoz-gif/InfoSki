@@ -116,12 +116,27 @@
       </a>
     </article>
 
-    <article class="station">
-      <h3>🗺️ Plan des pistes</h3>
-      <p>Plan des pistes à venir.</p>
-    </article>
+    <article class="station" id="plan-tignes" hidden>
+  <h3>🗺️ Plan des pistes de Tignes</h3>
 
+  <p>Consultez le plan officiel du domaine Tignes–Val d'Isère.</p>
+
+  <a href="https://files.skimap.org/l3ptz32e7o985t0941vyllpr5nx7.pdf"
+     target="_blank" rel="noopener">
+    📥 Voir et télécharger le plan des pistes
+  </a>
+</article>
   </div>
+  <article class="station" id="plan-chamrousse" hidden>
+  <h3>🗺️ Plan des pistes de Chamrousse</h3>
+
+  <p>Consultez le plan officiel du domaine skiable.</p>
+
+  <a href="https://www.chamrousse.com/plan-des-pistes.html"
+     target="_blank" rel="noopener">
+    📥 Voir le plan des pistes
+  </a>
+</article>
 
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -152,10 +167,12 @@ console.log("Tignes détecté :", estTignes);
   document.getElementById("enneigement-tignes").hidden = !estTignes;
   document.getElementById("ouvertures-tignes").hidden = !estTignes;
   document.getElementById("webcams-tignes").hidden = !estTignes;
+  document.getElementById("plan-tignes").hidden = !estTignes;
 
   document.getElementById("enneigement-chamrousse").hidden = !estChamrousse;
   document.getElementById("ouvertures-chamrousse").hidden = !estChamrousse;
   document.getElementById("webcams-chamrousse").hidden = !estChamrousse;
+  document.getElementById("plan-chamrousse").hidden = !estChamrousse;
 
   // Coordonnées météo
   const stations = {
