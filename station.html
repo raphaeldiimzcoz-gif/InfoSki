@@ -514,6 +514,35 @@
     Voir les plans officiels
   </a>
 </article>
+  <article class="station" id="ouvertures-valcenis" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de Val Cenis</h3>
+
+  <p>
+    Consultez en temps réel les pistes ouvertes et fermées,
+    ainsi que l'état des remontées mécaniques.
+  </p>
+
+  <a href="https://www.valcenis.com/info-neige-et-pistes-alpin/"
+     target="_blank" rel="noopener">
+    Voir les ouvertures officielles
+  </a>
+</article>
+  <article class="station" id="webcams-valcenis" hidden>
+  <h3>📷 Webcams de Val Cenis</h3>
+  <p>Consultez les images en direct des différents secteurs du domaine skiable.</p>
+  <a href="https://www.valcenis.com/webcams/"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams officielles
+  </a>
+</article>
+  <article class="station" id="plan-valcenis" hidden>
+  <h3>🗺️ Plan des pistes de Val Cenis</h3>
+  <p>Consultez le plan officiel des pistes et des remontées mécaniques de Val Cenis.</p>
+  <a href="https://www.valcenis.com/plan-des-pistes/"
+     target="_blank" rel="noopener">
+    Voir le plan officiel des pistes
+  </a>
+</article>
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
   </p>
@@ -585,6 +614,11 @@ document.getElementById("plan-menuires").hidden = !estLesMenuires;
 document.getElementById("ouvertures-lessaisies").hidden = !estLesSaisies;
 document.getElementById("webcams-lessaisies").hidden = !estLesSaisies;
 document.getElementById("plan-lessaisies").hidden = !estLesSaisies;
+
+  const estValCenis = nomNormalise === "val cenis";
+document.getElementById("ouvertures-valcenis").hidden = !estValCenis;
+document.getElementById("webcams-valcenis").hidden = !estValCenis;
+document.getElementById("plan-valcenis").hidden = !estValCenis;
   
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
