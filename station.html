@@ -570,6 +570,38 @@
     Voir le plan officiel des pistes
   </a>
 </article>
+  <article class="station" id="ouvertures-aussois" hidden>
+  <h3>🎿 Pistes et remontées mécaniques d'Aussois</h3>
+
+  <p>
+    Consultez en direct les pistes ouvertes et fermées
+    ainsi que l'état des remontées mécaniques.
+  </p>
+
+  <a href="https://www.aussois.com/info-neige-et-pistes/"
+     target="_blank" rel="noopener">
+    Voir les ouvertures officielles
+  </a>
+</article>
+  <article class="station" id="webcams-aussois" hidden>
+  <h3>📷 Webcams d'Aussois</h3>
+  <p>Consultez les images en direct du village et des différents secteurs du domaine skiable.</p>
+  <a href="https://www.aussois.com/webcam/"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams officielles
+  </a>
+</article>
+  <article class="station" id="plan-aussois" hidden>
+  <h3>🗺️ Plan des pistes d'Aussois</h3>
+  <p>
+    Consultez et téléchargez le plan officiel des pistes
+    de ski alpin et de ski nordique.
+  </p>
+  <a href="https://www.aussois.com/info-neige-et-pistes/"
+     target="_blank" rel="noopener">
+    Voir le plan officiel des pistes
+  </a>
+</article>
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
   </p>
@@ -606,6 +638,11 @@ document.getElementById("plan-tignes").hidden = !estTignes;
 document.getElementById("ouvertures-lanorma").hidden = !estLaNorma;
 document.getElementById("webcams-lanorma").hidden = !estLaNorma;
 document.getElementById("plan-lanorma").hidden = !estLaNorma;
+
+  const estAussois = nomNormalise === "aussois";
+document.getElementById("ouvertures-aussois").hidden = !estAussois;
+document.getElementById("webcams-aussois").hidden = !estAussois;
+document.getElementById("plan-aussois").hidden = !estAussois;
 
   
   const estValDisere = nomNormalise === "val d'isère";
