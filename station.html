@@ -150,6 +150,17 @@
     </a>
   </p>
 </article>
+    <article class="station" id="webcams-2alpes" hidden>
+  <h3>📷 Webcams des 2 Alpes</h3>
+  <p>Vue en direct de la station et du domaine skiable.</p>
+
+  <p>
+    <a href="https://www.skipass-2alpes.com/fr/webcams"
+       target="_blank" rel="noopener">
+      Voir toutes les webcams des 2 Alpes
+    </a>
+  </p>
+</article>
 
     <article class="station" id="webcams-chamrousse" hidden>
       <h3>📷 Webcams de Chamrousse</h3>
@@ -217,6 +228,7 @@ document.getElementById("plan-tignes").hidden = !estTignes;
 const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
 document.getElementById("ouvertures-2alpes").hidden = !est2Alpes;
+document.getElementById("webcams-2alpes").hidden = !est2Alpes;
 
 document.getElementById("enneigement-chamrousse").hidden = !estChamrousse;
 document.getElementById("ouvertures-chamrousse").hidden = !estChamrousse;
