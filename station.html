@@ -313,24 +313,44 @@ document.getElementById("webcams-chamrousse").hidden = !estChamrousse;
 document.getElementById("plan-chamrousse").hidden = !estChamrousse;
 
   // Coordonnées météo
+
 const stations = {
-  "tignes": {
-    latitude: 45.468,
-    longitude: 6.906
-  },
-  "chamrousse": {
-    latitude: 45.127,
-    longitude: 5.878
-  },
-  "les 2 alpes": {
-    latitude: 45.007553,
-    longitude: 6.121801
-  },
-  "les 7 laux": {
-    latitude: 45.245316,
-    longitude: 5.996428
-  }
+  "tignes": { latitude: 45.468, longitude: 6.906 },
+  "chamrousse": { latitude: 45.127, longitude: 5.878 },
+  "les 2 alpes": { latitude: 45.007553, longitude: 6.121801 },
+  "les 7 laux": { latitude: 45.245316, longitude: 5.996428 },
+
+  "alpe d'huez": { latitude: 45.0900, longitude: 6.0700 },
+  "villard-de-lans": { latitude: 45.071, longitude: 5.551 },
+  "autrans-méaudre": { latitude: 45.175, longitude: 5.543 },
+
+  "val d'isère": { latitude: 45.448, longitude: 6.980 },
+  "les arcs": { latitude: 45.5717, longitude: 6.8078 },
+  "la plagne": { latitude: 45.5064, longitude: 6.6772 },
+  "val thorens": { latitude: 45.2981, longitude: 6.5800 },
+  "méribel": { latitude: 45.4011, longitude: 6.5656 },
+  "courchevel": { latitude: 45.4150, longitude: 6.6339 },
+  "les menuires": { latitude: 45.3236, longitude: 6.5375 },
+  "les saisies": { latitude: 45.7572, longitude: 6.5392 },
+  "val cenis": { latitude: 45.284, longitude: 6.880 },
+  "la norma": { latitude: 45.2017, longitude: 6.6969 },
+  "aussois": { latitude: 45.23209, longitude: 6.740536 },
+  "valloire": { latitude: 45.165, longitude: 6.429 },
+
+  "chamonix": { latitude: 45.9237, longitude: 6.8694 },
+  "megève": { latitude: 45.856, longitude: 6.617 },
+  "avoriaz": { latitude: 46.191715, longitude: 6.775475 },
+  "morzine": { latitude: 46.179, longitude: 6.709 },
+  "les gets": { latitude: 46.158, longitude: 6.668 },
+  "la clusaz": { latitude: 45.904, longitude: 6.423 },
+  "le grand-bornand": { latitude: 45.942, longitude: 6.428 },
+  "flaine": { latitude: 46.005, longitude: 6.696 },
+  "samoëns": { latitude: 46.083, longitude: 6.727 },
+
+  "serre chevalier": { latitude: 44.9444, longitude: 6.5667 },
+  "montgenèvre": { latitude: 44.932, longitude: 6.724 }
 };
+
 
   const position = stations[nomNormalise];
   const meteo = document.getElementById("meteo");
