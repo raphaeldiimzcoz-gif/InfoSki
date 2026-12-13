@@ -281,6 +281,15 @@
     </a>
   </p>
 </article>
+    <article class="station" id="plan-valdisere" hidden>
+  <h3>🗺️ Plan des pistes de Val d'Isère</h3>
+  <p>Consultez le plan officiel du domaine skiable Tignes–Val d'Isère.</p>
+
+  <a href="https://www.valdisere.com/live/plan-des-pistes/"
+     target="_blank" rel="noopener">
+    Voir le plan des pistes et les ouvertures
+  </a>
+</article>
 
   </div>
   <article class="station" id="plan-chamrousse" hidden>
@@ -329,6 +338,7 @@ document.getElementById("plan-tignes").hidden = !estTignes;
   const estValDisere = nomNormalise === "val d'isère";
 document.getElementById("ouvertures-valdisere").hidden = !estValDisere;
 document.getElementById("webcams-valdisere").hidden = !estValDisere;
+document.getElementById("plan-valdisere").hidden = !estValDisere;
 
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
