@@ -543,6 +543,33 @@
     Voir le plan officiel des pistes
   </a>
 </article>
+  <article class="station" id="ouvertures-lanorma" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de La Norma</h3>
+  <p>Consultez les pistes ouvertes et fermées ainsi que l'état des remontées mécaniques.</p>
+  <a href="https://www.la-norma.fr/info-neige-et-pistes/"
+   target="_blank" rel="noopener">
+  Voir les ouvertures officielles
+</a>
+</article>
+  <article class="station" id="webcams-lanorma" hidden>
+  <h3>📷 Webcams de La Norma</h3>
+  <p>Consultez les images en direct du domaine skiable et du village.</p>
+ <a href="https://www.la-norma.fr/webcam/"
+   target="_blank" rel="noopener">
+  Voir toutes les webcams officielles
+</a>
+</article>
+ <article class="station" id="plan-lanorma" hidden>
+  <h3>🗺️ Plan des pistes de La Norma</h3>
+  <p>
+    Consultez le plan officiel des pistes et des remontées
+    mécaniques de La Norma.
+  </p>
+  <a href="https://www.la-norma.fr/info-neige-et-pistes/"
+     target="_blank" rel="noopener">
+    Voir le plan officiel des pistes
+  </a>
+</article>
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
   </p>
@@ -575,6 +602,12 @@ document.getElementById("ouvertures-tignes").hidden = !estTignes;
 document.getElementById("webcams-tignes").hidden = !estTignes;
 document.getElementById("plan-tignes").hidden = !estTignes;
 
+  const estLaNorma = nomNormalise === "la norma";
+document.getElementById("ouvertures-lanorma").hidden = !estLaNorma;
+document.getElementById("webcams-lanorma").hidden = !estLaNorma;
+document.getElementById("plan-lanorma").hidden = !estLaNorma;
+
+  
   const estValDisere = nomNormalise === "val d'isère";
 document.getElementById("ouvertures-valdisere").hidden = !estValDisere;
 document.getElementById("webcams-valdisere").hidden = !estValDisere;
