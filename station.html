@@ -319,6 +319,31 @@ document.getElementById("ouvertures-chamrousse").hidden = !estChamrousse;
 document.getElementById("webcams-chamrousse").hidden = !estChamrousse;
 document.getElementById("plan-chamrousse").hidden = !estChamrousse;
 
+const bulletinsNeige = {
+  "val d'isère": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "les arcs": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "la plagne": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "val thorens": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "méribel": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "courchevel": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "les menuires": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "les saisies": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "val cenis": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "la norma": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "aussois": "https://www.skiinfo.fr/savoie/bulletin-neige",
+  "valloire": "https://www.skiinfo.fr/savoie/bulletin-neige"
+};
+
+const articleNeige = document.getElementById("enneigement-autres");
+const lienNeige = document.getElementById("lien-enneigement");
+const titreNeige = document.getElementById("titre-enneigement");
+
+if (bulletinsNeige[nomNormalise]) {
+  articleNeige.hidden = false;
+  titreNeige.textContent = "❄️ Enneigement de " + nom;
+  lienNeige.href = bulletinsNeige[nomNormalise];
+}
+
   // Coordonnées météo
 
 const stations = {
