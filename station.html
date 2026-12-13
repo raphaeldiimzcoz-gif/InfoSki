@@ -466,6 +466,30 @@
     Voir le plan officiel des pistes
   </a>
 </article>
+  <article class="station" id="ouvertures-menuires" hidden>
+  <h3>🎿 Pistes et remontées mécaniques des Menuires</h3>
+  <p>Consultez en direct les pistes ouvertes et fermées ainsi que l'état des remontées mécaniques.</p>
+  <a href="https://lesmenuires.com/fr/direct"
+     target="_blank" rel="noopener">
+    Voir les ouvertures officielles
+  </a>
+</article>
+  <article class="station" id="webcams-menuires" hidden>
+  <h3>📷 Webcams des Menuires</h3>
+  <p>Consultez les images en direct de La Croisette, La Masse, Les Bruyères et des sommets.</p>
+  <a href="https://lesmenuires.com/fr/webcams"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams officielles
+  </a>
+</article>
+  <article class="station" id="plan-menuires" hidden>
+  <h3>🗺️ Plan des pistes des Menuires</h3>
+  <p>Consultez le plan officiel des pistes des Menuires et des 3 Vallées.</p>
+  <a href="https://lesmenuires.com/fr/plan-des-pistes"
+     target="_blank" rel="noopener">
+    Voir le plan officiel des pistes
+  </a>
+</article>
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
   </p>
@@ -506,7 +530,7 @@ document.getElementById("plan-valdisere").hidden = !estValDisere;
   const estLesArcs = nomNormalise === "les arcs";
 document.getElementById("ouvertures-lesarcs").hidden = !estLesArcs;
 document.getElementById("webcams-lesarcs").hidden = !estLesArcs;
-  document.getElementById("plan-lesarcs").hidden = !estLesArcs;
+document.getElementById("plan-lesarcs").hidden = !estLesArcs;
 
   const estLaPlagne = nomNormalise === "la plagne";
 document.getElementById("ouvertures-laplagne").hidden = !estLaPlagne;
@@ -527,6 +551,11 @@ document.getElementById("plan-meribel").hidden = !estMeribel;
 document.getElementById("ouvertures-courchevel").hidden = !estCourchevel;
 document.getElementById("webcams-courchevel").hidden = !estCourchevel;
 document.getElementById("plan-courchevel").hidden = !estCourchevel;
+
+  const estLesMenuires = nomNormalise === "les menuires";
+document.getElementById("ouvertures-menuires").hidden = !estLesMenuires;
+document.getElementById("webcams-menuires").hidden = !estLesMenuires;
+document.getElementById("plan-menuires").hidden = !estLesMenuires;
   
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
