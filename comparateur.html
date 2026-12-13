@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparateur - InfoSki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🎿 InfoSki</h1>
+    <p>Comparateur de stations</p>
+  </header>
+
+  <main class="stations">
+    <h2>Comparer deux stations</h2>
+
+    <div class="grid">
+      <article class="station">
+        <h3>Station 1</h3>
+        <select id="station1">
+          <option value="Tignes">Tignes</option>
+          <option value="Chamrousse">Chamrousse</option>
+        </select>
+      </article>
+
+      <article class="station">
+        <h3>Station 2</h3>
+        <select id="station2">
+          <option value="Chamrousse">Chamrousse</option>
+          <option value="Tignes">Tignes</option>
+        </select>
+      </article>
+    </div>
+
+    <button onclick="comparer()">Comparer</button>
+
+    <div id="resultats"></div>
+
+    <p><a href="index.html">← Retour à l'accueil</a></p>
+  </main>
+
+  <script src="comparateur.js"></script>
+
+</body>
+</html>
