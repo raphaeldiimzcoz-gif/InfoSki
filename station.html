@@ -450,6 +450,22 @@
     Voir les ouvertures officielles
   </a>
 </article>
+  <article class="station" id="webcams-courchevel" hidden>
+  <h3>📷 Webcams de Courchevel</h3>
+  <p>Consultez les images en direct des différents secteurs de Courchevel.</p>
+  <a href="https://www.courchevel.com/fr/infos-live/webcams/"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams officielles
+  </a>
+</article>
+  <article class="station" id="plan-courchevel" hidden>
+  <h3>🗺️ Plan des pistes de Courchevel</h3>
+  <p>Consultez le plan officiel des pistes de Courchevel et des 3 Vallées.</p>
+  <a href="https://www.courchevel.com/fr/infos-live/plan-des-pistes/"
+     target="_blank" rel="noopener">
+    Voir le plan officiel des pistes
+  </a>
+</article>
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
   </p>
@@ -506,6 +522,11 @@ document.getElementById("plan-valthorens").hidden = !estValThorens;
 document.getElementById("ouvertures-meribel").hidden = !estMeribel;
 document.getElementById("webcams-meribel").hidden = !estMeribel;
 document.getElementById("plan-meribel").hidden = !estMeribel;
+
+  const estCourchevel = nomNormalise === "courchevel";
+document.getElementById("ouvertures-courchevel").hidden = !estCourchevel;
+document.getElementById("webcams-courchevel").hidden = !estCourchevel;
+document.getElementById("plan-courchevel").hidden = !estCourchevel;
   
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
