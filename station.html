@@ -315,7 +315,10 @@ document.getElementById("ouvertures-tignes").hidden = !estTignes;
 document.getElementById("webcams-tignes").hidden = !estTignes;
 document.getElementById("plan-tignes").hidden = !estTignes;
 
-const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
+  const estValDisere = nomNormalise === "val d'isère";
+document.getElementById("ouvertures-valdisere").hidden = !estValDisere;
+
+  const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
 document.getElementById("ouvertures-2alpes").hidden = !est2Alpes;
 document.getElementById("webcams-2alpes").hidden = !est2Alpes;
