@@ -362,6 +362,32 @@
     </a>
   </p>
 </article>
+  <article class="station" id="webcams-laplagne" hidden>
+  <h3>📷 Webcams de La Plagne</h3>
+
+  <p>
+    Consultez les images en direct des différents secteurs
+    de La Plagne et du domaine skiable.
+  </p>
+
+  <a href="https://www.la-plagne.com/decouvrir-la-plagne/domaine-skiable/webcams"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams officielles
+  </a>
+</article>
+  <article class="station" id="plan-laplagne" hidden>
+  <h3>🗺️ Plan des pistes de La Plagne</h3>
+
+  <p>
+    Consultez le plan officiel du domaine skiable
+    de La Plagne et les informations d'ouverture.
+  </p>
+
+  <a href="https://www.la-plagne.com/decouvrir-la-plagne/domaine-skiable/plan-des-pistes"
+     target="_blank" rel="noopener">
+    Voir le plan officiel et les ouvertures
+  </a>
+</article>
 
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -407,6 +433,8 @@ document.getElementById("webcams-lesarcs").hidden = !estLesArcs;
 
   const estLaPlagne = nomNormalise === "la plagne";
 document.getElementById("ouvertures-laplagne").hidden = !estLaPlagne;
+document.getElementById("webcams-laplagne").hidden = !estLaPlagne;
+document.getElementById("plan-laplagne").hidden = !estLaPlagne;
   
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
