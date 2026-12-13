@@ -418,7 +418,38 @@
     Voir le plan officiel des pistes
   </a>
 </article>
-
+<article class="station" id="ouvertures-meribel" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de Méribel</h3>
+  <p>Consultez en direct les pistes ouvertes et fermées ainsi que l'état des remontées mécaniques.</p>
+  <a href="https://www.meribel.net/informations-pratiques/ouverture-plan-pistes-3-vallees/"
+     target="_blank" rel="noopener">
+    Voir les ouvertures officielles
+  </a>
+</article>
+  <article class="station" id="webcams-meribel" hidden>
+  <h3>📷 Webcams de Méribel</h3>
+  <p>Consultez les images en direct des différents secteurs de la station.</p>
+  <a href="https://www.meribel.net/webcams/"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams officielles
+  </a>
+</article>
+  <article class="station" id="plan-meribel" hidden>
+  <h3>🗺️ Plan des pistes de Méribel</h3>
+  <p>Consultez le plan officiel des pistes de Méribel et des 3 Vallées.</p>
+  <a href="https://www.meribel.net/informations-pratiques/documents-pratiques/"
+     target="_blank" rel="noopener">
+    Voir le plan officiel des pistes
+  </a>
+</article>
+  <article class="station" id="ouvertures-courchevel" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de Courchevel</h3>
+  <p>Consultez en direct les pistes ouvertes et fermées ainsi que l'état des remontées mécaniques.</p>
+  <a href="https://www.courchevel.com/fr/infos-live/"
+     target="_blank" rel="noopener">
+    Voir les ouvertures officielles
+  </a>
+</article>
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
   </p>
@@ -470,6 +501,11 @@ document.getElementById("plan-laplagne").hidden = !estLaPlagne;
 document.getElementById("ouvertures-valthorens").hidden = !estValThorens;
 document.getElementById("webcams-valthorens").hidden = !estValThorens;
 document.getElementById("plan-valthorens").hidden = !estValThorens;
+
+  const estMeribel = nomNormalise === "méribel";
+document.getElementById("ouvertures-meribel").hidden = !estMeribel;
+document.getElementById("webcams-meribel").hidden = !estMeribel;
+document.getElementById("plan-meribel").hidden = !estMeribel;
   
   const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
 document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
