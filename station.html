@@ -892,6 +892,87 @@ const stations = {
 </script>
   chargerMeteo();
 </script>
+<script>
+  const followButton = document.getElementById("follow-button");
+  const followMessage = document.getElementById("follow-message");
+
+  let stationSuivie = false;
+
+  async function verifierSuivi() {
+    const { data: { user } } = await supabaseClient.auth.getUser();
+
+    if (!user) {
+      followButton.textContent = "⭐ Suivre cette station";
+      return;
+    }
+
+    const { data, error } = await supabaseClient
+      .from("followed_stations")
+      .select("id")
+      .eq("user_id", user.id)
+      .eq("station_name", nom)
+      .maybeSingle();
+
+    if (error) {
+      followMessage.textContent = "Impossible de vérifier le suivi.";
+      return;
+    }
+
+    stationSuivie = !!data;
+    followButton.textContent = stationSuivie
+      ? "⭐ Ne plus suivre"
+      : "⭐ Suivre cette station";
+  }
+
+  followButton.addEventListener("click", async () => {
+    const { data: { user } } = await supabaseClient.auth.getUser();
+
+    if (!user) {
+      followMessage.textContent =
+        "Connecte-toi sur la page d'accueil pour suivre cette station.";
+      return;
+    }
+
+    followButton.disabled = true;
+
+    if (stationSuivie) {
+      const { error } = await supabaseClient
+        .from("followed_stations")
+        .delete()
+        .eq("user_id", user.id)
+        .eq("station_name", nom);
+
+      if (error) {
+        followMessage.textContent = "Erreur : " + error.message;
+      } else {
+        stationSuivie = false;
+        followMessage.textContent = "Tu ne suis plus cette station.";
+      }
+    } else {
+      const { error } = await supabaseClient
+        .from("followed_stations")
+        .insert({
+          user_id: user.id,
+          station_name: nom
+        });
+
+      if (error) {
+        followMessage.textContent = "Erreur : " + error.message;
+      } else {
+        stationSuivie = true;
+        followMessage.textContent = "Station ajoutée à tes suivis !";
+      }
+    }
+
+    followButton.textContent = stationSuivie
+      ? "⭐ Ne plus suivre"
+      : "⭐ Suivre cette station";
+
+    followButton.disabled = false;
+  });
+
+  verifierSuivi();
+</script>
 <p><a href="mentions-legales.html">Mentions légales</a></p>
 <p><a href="confidentialite.html">Politique de confidentialité</a></p>
 </body>
