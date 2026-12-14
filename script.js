@@ -66,10 +66,10 @@ const stations = [
     photo: "https://reservation.courchevel.com/medias/images/info_menu/multitailles/1920x1440_compressed-village-02-221.jpg"
   },
   {
-    nom: "Les Menuires",
-    departement: "Savoie",
-    photo: "https://asset-prod.france.fr/xlarge_Les_Menuires_3_Val_3_Vallees_Janoka82_Getty_Images_f9168b40ab.jpg"
-  },
+  nom: "Les Menuires",
+  departement: "Savoie",
+  photo: "https://static.lesmenuires.com/medias/hero/m/6012ddc313752.jpg"
+},
   {
     nom: "Les Saisies",
     departement: "Savoie",
