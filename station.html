@@ -643,6 +643,19 @@
     Voir le plan officiel des pistes
   </a>
 </article>
+  <article class="station" id="ouvertures-villard" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de Villard-de-Lans</h3>
+
+  <p>
+    Consultez les informations sur les pistes ouvertes et fermées
+    ainsi que l'état des remontées mécaniques.
+  </p>
+
+  <a href="https://www.villarddelans-correnconenvercors.com/live/info-pistes/"
+     target="_blank" rel="noopener">
+    Voir les ouvertures officielles
+  </a>
+</article>
   
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -663,6 +676,9 @@
   document.getElementById("nom-station").textContent = nom;
   document.getElementById("departement").textContent = departement;
   document.title = nom + " - InfoSki";
+
+  const estVillard = nomNormalise === "villard-de-lans";
+document.getElementById("ouvertures-villard").hidden = !estVillard;
 
   const estTignes = nomNormalise === "tignes";
   console.log("Nom de la station :", nom);
