@@ -690,8 +690,7 @@
   document.getElementById("departement").textContent = departement;
   document.title = nom + " - InfoSki";
 
-  const estVillard = nomNormalise === "villard-de-lans";
-document.getElementById("ouvertures-villard").hidden = !estVillard;
+  
 
   const estTignes = nomNormalise === "tignes";
   console.log("Nom de la station :", nom);
@@ -714,6 +713,10 @@ document.getElementById("plan-valloire").hidden = !estValloire;
 document.getElementById("ouvertures-lanorma").hidden = !estLaNorma;
 document.getElementById("webcams-lanorma").hidden = !estLaNorma;
 document.getElementById("plan-lanorma").hidden = !estLaNorma;
+
+  const estVillard = nomNormalise === "villard-de-lans";
+document.getElementById("ouvertures-villard").hidden = !estVillard;
+document.getElementById("webcams-villard").hidden = !estVillard;
 
   const estAussois = nomNormalise === "aussois";
 document.getElementById("ouvertures-aussois").hidden = !estAussois;
