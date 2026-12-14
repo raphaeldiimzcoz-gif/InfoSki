@@ -32,127 +32,132 @@ const stations = [
   }
 ];
 
- {
-  nom: "Tignes",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
-},
-  {
-  nom: "Val d'Isère",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Les Arcs",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
-},
-{
-  nom: "La Plagne",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
-}, 
-{
-  nom: "Val Thorens",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
-},  
-{
-  nom: "Méribel",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Courchevel",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Les Menuires",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Les Saisies",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Val Cenis",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
-},
-  {
-  nom: "La Norma",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
-},
-  {
-  nom: "Aussois",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Valloire",
-  departement: "Savoie",
-  photo: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80"
-},
 
- {
-  nom: "Chamonix",
-  departement: "Haute-Savoie",
-  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Megève",
-  departement: "Haute-Savoie",
-  photo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Avoriaz",
-  departement: "Haute-Savoie",
-  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Morzine",
-  departement: "Haute-Savoie",
-  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Les Gets",
-  departement: "Haute-Savoie",
-  photo: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "La Clusaz",
-  departement: "Haute-Savoie",
-  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Le Grand-Bornand",
-  departement: "Haute-Savoie",
-  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
-},
   {
-  nom: "Flaine",
-  departement: "Haute-Savoie",
-  photo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
-},
+    nom: "Tignes",
+    departement: "Savoie",
+    photo: ""
+  },
   {
-  nom: "Samoëns",
-  departement: "Haute-Savoie",
-  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Serre Chevalier",
-  departement: "Hautes-Alpes",
-  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
-},
- {
-  nom: "Montgenèvre",
-  departement: "Hautes-Alpes",
-  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
-},
+    nom: "Val d'Isère",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "Les Arcs",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "La Plagne",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "Val Thorens",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "Méribel",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "Courchevel",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "Les Menuires",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "Les Saisies",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "Val Cenis",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "La Norma",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "Aussois",
+    departement: "Savoie",
+    photo: ""
+  },
+  {
+    nom: "Valloire",
+    departement: "Savoie",
+    photo: ""
+  }
+
+
+  {
+    nom: "Chamonix",
+    departement: "Haute-Savoie",
+    photo: ""
+  },
+  {
+    nom: "Megève",
+    departement: "Haute-Savoie",
+    photo: ""
+  },
+  {
+    nom: "Avoriaz",
+    departement: "Haute-Savoie",
+    photo: ""
+  },
+  {
+    nom: "Morzine",
+    departement: "Haute-Savoie",
+    photo: ""
+  },
+  {
+    nom: "Les Gets",
+    departement: "Haute-Savoie",
+    photo: ""
+  },
+  {
+    nom: "La Clusaz",
+    departement: "Haute-Savoie",
+    photo: ""
+  },
+  {
+    nom: "Le Grand-Bornand",
+    departement: "Haute-Savoie",
+    photo: ""
+  },
+  {
+    nom: "Flaine",
+    departement: "Haute-Savoie",
+    photo: ""
+  },
+  {
+    nom: "Samoëns",
+    departement: "Haute-Savoie",
+    photo: ""
+  }
+
+
+  {
+    nom: "Serre Chevalier",
+    departement: "Hautes-Alpes",
+    photo: ""
+  },
+  {
+    nom: "Montgenèvre",
+    departement: "Hautes-Alpes",
+    photo: ""
+  }
+
 ];
 
 const liste = document.getElementById("liste-stations");
