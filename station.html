@@ -993,6 +993,58 @@
     Voir le plan des pistes
   </a>
 </article>
+  <article class="station" id="enneigement-les-gets" hidden>
+  <h3>❄️ Enneigement des Gets</h3>
+
+  <p>
+    Consultez les informations sur l'enneigement
+    et les conditions du domaine skiable des Gets.
+  </p>
+
+  <a href="https://www.lesgets.com/ski/domaine-skiable-les-gets/"
+     target="_blank" rel="noopener">
+    Voir les informations du domaine skiable
+  </a>
+</article>
+  <article class="station" id="ouvertures-les-gets" hidden>
+  <h3>🎿 Pistes et remontées mécaniques des Gets</h3>
+
+  <p>
+    Consultez les pistes ouvertes et fermées ainsi que
+    l'état des remontées mécaniques.
+  </p>
+
+  <a href="https://www.lesgets.com/ski/domaine-skiable-les-gets/"
+     target="_blank" rel="noopener">
+    Voir les ouvertures en direct
+  </a>
+</article>
+  <article class="station" id="webcams-les-gets" hidden>
+  <h3>📷 Webcams des Gets</h3>
+
+  <p>
+    Consultez les images en direct de la station,
+    des pistes et des montagnes environnantes.
+  </p>
+
+  <a href="https://www.lesgets.com/webcams/"
+     target="_blank" rel="noopener">
+    Voir les webcams en direct
+  </a>
+</article>
+  <article class="station" id="plan-les-gets" hidden>
+  <h3>🗺️ Plan des pistes des Gets</h3>
+
+  <p>
+    Consultez le plan des pistes et des remontées mécaniques
+    du domaine skiable des Gets.
+  </p>
+
+  <a href="https://www.lesgets.com/ski/plan-des-pistes/"
+     target="_blank" rel="noopener">
+    Voir le plan des pistes
+  </a>
+</article>
   
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -1032,6 +1084,12 @@ document.getElementById("plan-tignes").hidden = !estTignes;
 document.getElementById("ouvertures-valloire").hidden = !estValloire;
 document.getElementById("webcams-valloire").hidden = !estValloire;
 document.getElementById("plan-valloire").hidden = !estValloire;
+
+  const estLesGets = nomNormalise === "les gets";
+document.getElementById("enneigement-les-gets").hidden = !estLesGets;
+document.getElementById("ouvertures-les-gets").hidden = !estLesGets;
+document.getElementById("webcams-les-gets").hidden = !estLesGets;
+document.getElementById("plan-les-gets").hidden = !estLesGets;
 
   const estMorzine = nomNormalise === "morzine";
 document.getElementById("enneigement-morzine").hidden = !estMorzine;
