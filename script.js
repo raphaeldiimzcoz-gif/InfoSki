@@ -166,8 +166,7 @@ carte.innerHTML = `
     <h3>${station.nom}</h3>
     <p class="station-departement">${station.departement}</p>
     <p>Découvrez les informations de cette station.</p>
-    <a href="station.html?nom=${encodeURIComponent(station.nom)}&departement=${encodeURIComponent(station.departement)}">
-      Voir la fiche →
+<a href="station?nom=${encodeURIComponent(station.nom)}&departement=${encodeURIComponent(station.departement)}">      Voir la fiche →
     </a>
   </div>
 `;
