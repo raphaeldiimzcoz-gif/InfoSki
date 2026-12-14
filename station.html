@@ -1305,6 +1305,58 @@
     Consulter le plan des pistes
   </a>
 </article>
+  <article class="station" id="enneigement-montgenevre" hidden>
+  <h3>❄️ Enneigement de Montgenèvre</h3>
+
+  <p>
+    Consultez les hauteurs de neige et les conditions
+    d'enneigement du domaine skiable.
+  </p>
+
+  <a href="https://www.montgenevre.com/"
+     target="_blank" rel="noopener">
+    Voir les informations sur la neige
+  </a>
+</article>
+  <article class="station" id="ouvertures-montgenevre" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de Montgenèvre</h3>
+
+  <p>
+    Consultez les pistes ouvertes et fermées ainsi que
+    l'état des remontées mécaniques du domaine skiable.
+  </p>
+
+  <a href="https://montgenevre.com/hiver/en-direct/infos-neige"
+     target="_blank" rel="noopener">
+    Voir les ouvertures en direct
+  </a>
+</article>
+  <article class="station" id="webcams-montgenevre" hidden>
+  <h3>📷 Webcams de Montgenèvre</h3>
+
+  <p>
+    Découvrez les panoramas et les conditions météo
+    en direct depuis les différents secteurs de la station.
+  </p>
+
+  <a href="https://montgenevre.com/hiver/en-direct/webcams"
+     target="_blank" rel="noopener">
+    Voir les webcams en direct
+  </a>
+</article>
+  <article class="station" id="plan-montgenevre" hidden>
+  <h3>🗺️ Plan des pistes de Montgenèvre</h3>
+
+  <p>
+    Retrouvez le plan des pistes et des remontées mécaniques
+    du domaine skiable de Montgenèvre.
+  </p>
+
+  <a href="https://montgenevre.com/hiver/ski/plan-des-pistes"
+     target="_blank" rel="noopener">
+    Consulter le plan des pistes
+  </a>
+</article>
 
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -1344,6 +1396,12 @@ document.getElementById("plan-tignes").hidden = !estTignes;
 document.getElementById("ouvertures-valloire").hidden = !estValloire;
 document.getElementById("webcams-valloire").hidden = !estValloire;
 document.getElementById("plan-valloire").hidden = !estValloire;
+
+  const estMontgenevre = nomNormalise === "montgenèvre";
+document.getElementById("enneigement-montgenevre").hidden = !estMontgenevre;
+document.getElementById("ouvertures-montgenevre").hidden = !estMontgenevre;
+document.getElementById("webcams-montgenevre").hidden = !estMontgenevre;
+document.getElementById("plan-montgenevre").hidden = !estMontgenevre;
 
   const estSerreChevalier = nomNormalise === "serre chevalier";
 document.getElementById("enneigement-serre-chevalier").hidden = !estSerreChevalier;
