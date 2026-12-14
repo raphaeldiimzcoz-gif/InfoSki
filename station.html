@@ -8,9 +8,19 @@
   <meta name="description" content="Consultez les informations des stations de ski des Alpes : météo, enneigement, pistes ouvertes, remontées mécaniques, webcams et plans des pistes.">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-</head>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+<script>
+  const SUPABASE_URL = "https://sfhpsbukpvkdqzuqlhvb.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_auV7diL9UE-SIQip32wrGw_VLF1bl_c";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+</script>
+</head>
+ 
 <body>
 
 <header>
