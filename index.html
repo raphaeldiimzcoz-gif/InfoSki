@@ -51,26 +51,14 @@
   <div id="auth-form">
     <h3>Créer un compte</h3>
 
-    <input
-      type="text"
-      id="username"
-      placeholder="Ton pseudonyme"
-      autocomplete="username"
-    >
+    <input type="text" id="username"
+      placeholder="Ton pseudonyme" autocomplete="username">
 
-    <input
-      type="email"
-      id="email"
-      placeholder="Ton adresse e-mail"
-      autocomplete="email"
-    >
+    <input type="email" id="email"
+      placeholder="Ton adresse e-mail" autocomplete="email">
 
-    <input
-      type="password"
-      id="password"
-      placeholder="Ton mot de passe"
-      autocomplete="new-password"
-    >
+    <input type="password" id="password"
+      placeholder="Ton mot de passe" autocomplete="new-password">
 
     <button type="button" id="signup-button">
       Créer mon compte
@@ -89,15 +77,23 @@
 
   <div id="user-info" hidden>
     <p id="welcome-message"></p>
+
+    <h3>⭐ Mes stations suivies</h3>
+
+    <div id="mes-stations">
+      Chargement de tes stations...
+    </div>
+
     <button type="button" id="logout-button">
       Me déconnecter
     </button>
   </div>
 </section>
-    <section id="apropos" class="about">
-      <h2>À propos d'InfoSki</h2>
-      <p>InfoSki vous aide à choisir votre station grâce aux informations sur la neige, la météo et les pistes.</p>
-    </section>
+
+<section id="apropos" class="about">
+  <h2>À propos d'InfoSki</h2>
+  <p>InfoSki vous aide à choisir votre station grâce aux informations sur la neige, la météo et les pistes.</p>
+</section>
   </main>
 
   <footer>
