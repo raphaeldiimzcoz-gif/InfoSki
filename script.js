@@ -3,162 +3,158 @@ const stations = [
   {
     nom: "Les 2 Alpes",
     departement: "Isère",
-    photo: "https://www.france-voyage.com/tourisme/photos-deux-alpes-1509.htm"
+    photo: "https://cdn.bfldr.com/WIENNW6Q/as/7wsgf9vkhs5kpvrpj88hmw7z/Les_2_Alpes_Aerial_Valley_Day_c_Luka_Leroy__Les_2_Alpes?auto=webp&width=1024"
   },
   {
     nom: "Alpe d'Huez",
     departement: "Isère",
-    photo: "https://www.alpedhuez.com/fr/domaine-skiable-de-lalpe-dhuez/"
+    photo: "https://i.natgeofe.com/n/b583a817-5675-4bd1-bf27-9ced238a08ae/Alpedehuez3_web.jpg"
   },
   {
     nom: "Chamrousse",
     departement: "Isère",
-    photo: "https://images-montagne.anmsm.fr/"
+    photo: "https://www.chamrousse.com/medias/images/prestataires/multitailles/1920x1440_chamrousse-reservation-location-hebergement-appartement-chalet-station-ski-montagne-isere-alpes-france-31611.jpg"
   },
   {
     nom: "Les 7 Laux",
     departement: "Isère",
-    photo: "https://www.les7laux.com/hiver/la-station/presentation/photos-videos/"
+    photo: "https://woody.cloudly.space/app/uploads/les-sept-laux/2019/09/thumbs/dji-0281-1920x1080.jpg"
   },
   {
     nom: "Villard-de-Lans",
     departement: "Isère",
-    photo: "https://www.transaltitude.fr/"
+    photo: "https://www.villarddelans-correnconenvercors.com/app/uploads/villarddelanscorrencon/2021/08/thumbs/carolesavary-paysage-village-hiver-drone-4-1920x960.jpg"
   },
   {
     nom: "Autrans-Méaudre",
     departement: "Isère",
-    photo: "https://images-montagne.anmsm.fr/"
-  }
-];
-
+    photo: "https://www.autrans-location.com/wp-content/uploads/2025/11/ski-de-fond-vercors-25.jpg"
+  },
 
   {
     nom: "Tignes",
     departement: "Savoie",
-    photo: ""
+    photo: "https://tignes.cache.ephoto.fr/link/3c9igq/ufs1bwk0m3y365c.jpg"
   },
   {
     nom: "Val d'Isère",
     departement: "Savoie",
-    photo: ""
+    photo: "https://photos.travelmyth.com/blog/30159-Val_d_Isere_vue_aerienne.jpg?width=1380"
   },
   {
     nom: "Les Arcs",
     departement: "Savoie",
-    photo: ""
+    photo: "https://www.irishexaminer.com/cms_media/module_img/8512/4256266_8_articleinline_Oroko_Arc_1950.jpg"
   },
   {
     nom: "La Plagne",
     departement: "Savoie",
-    photo: ""
+    photo: "https://www.ski-lifts.com/app/uploads/2024/12/La-Plagne-scaled.jpg"
   },
   {
     nom: "Val Thorens",
     departement: "Savoie",
-    photo: ""
+    photo: "https://cdn-s-www.ledauphine.com/images/9943CDEC-F76A-4D86-A1A0-CD841037C118/NW_raw/la-station-de-val-thorens-a-ete-elue-pour-la-neuvieme-fois-meilleure-station-au-monde-photo-le-dl-g-s-1731436496.jpg"
   },
   {
     nom: "Méribel",
     departement: "Savoie",
-    photo: ""
+    photo: "https://petit-montagnard.fr/wp-content/uploads/2024/02/Meribel-domaines-skiables-France-min.jpeg"
   },
   {
     nom: "Courchevel",
     departement: "Savoie",
-    photo: ""
+    photo: "https://reservation.courchevel.com/medias/images/info_menu/multitailles/1920x1440_compressed-village-02-221.jpg"
   },
   {
     nom: "Les Menuires",
     departement: "Savoie",
-    photo: ""
+    photo: "https://asset-prod.france.fr/xlarge_Les_Menuires_3_Vallees_Janoka82_Getty_Images_f9168b40ab.jpg"
   },
   {
     nom: "Les Saisies",
     departement: "Savoie",
-    photo: ""
+    photo: "https://static.apidae-tourisme.com/filestore/objets-touristiques/images/187/232/20965563.jpg"
   },
   {
     nom: "Val Cenis",
     departement: "Savoie",
-    photo: ""
+    photo: "https://cdn.indebergen.nl/media/ogdefmtk/lanslevillard.jpeg?anchor=center&format=webp&height=870&mode=crop&quality=80&width=1160"
   },
   {
     nom: "La Norma",
     departement: "Savoie",
-    photo: ""
+    photo: "https://skipass.fr/p/resorts/648/header-la-norma-91bc3-1.jpg"
   },
   {
     nom: "Aussois",
     departement: "Savoie",
-    photo: ""
+    photo: "https://media.skirentalsolution.sport2000.fr/images/cache/post_cover/post/5b719c03e654b.jpeg"
   },
   {
     nom: "Valloire",
     departement: "Savoie",
-    photo: ""
-  }
-
+    photo: "https://media.schneemenschen.de/gallery/schneemenschen/entity/gallery/60f80ffe4c9d593f22fcd3d3/203462_valloire_ort.jpg"
+  },
 
   {
     nom: "Chamonix",
     departement: "Haute-Savoie",
-    photo: ""
+    photo: "https://cdn-v2.leotrippi.com/documents/chamonix-ski-resort.jpg"
   },
   {
     nom: "Megève",
     departement: "Haute-Savoie",
-    photo: ""
+    photo: "https://pictures.latribune.fr/cdn-cgi/image/format%3Dauto%2Cwidth%3D1200%2Cheight%3D675/media/melody/2025/12/25/larchitecte-henry-jacques-le-meme-a-dessine-les-codes-et-les-premiers-chalets-de-la-station-1766683907_6a646ed27d4964e646ed27d4922746v_.jpg"
   },
   {
     nom: "Avoriaz",
     departement: "Haute-Savoie",
-    photo: ""
+    photo: "https://woody.cloudly.space/app/uploads/hautesavoiemontblanc/2025/09/thumbs/poppr-VR-1920x960.webp"
   },
   {
     nom: "Morzine",
     departement: "Haute-Savoie",
-    photo: ""
+    photo: "https://en.morzine-avoriaz.com/app/uploads/iris-images/3279/20211207-sam-ingles-74-1920x1080-f50_50.webp"
   },
   {
     nom: "Les Gets",
     departement: "Haute-Savoie",
-    photo: ""
+    photo: "https://www.lesgets.com/app/uploads/2022/09/2022_01_10_rue_centre_village_neige_fraiche_LesGets_Laura_Bureau_6830_LD-1.jpg"
   },
   {
     nom: "La Clusaz",
     departement: "Haute-Savoie",
-    photo: ""
+    photo: "https://res.cloudinary.com/ht4mr7djk/image/upload/v1658668436/Resort%20Images/Covers/Desktop/r72.jpg"
   },
   {
     nom: "Le Grand-Bornand",
     departement: "Haute-Savoie",
-    photo: ""
+    photo: "https://docs.ski-planet.com/stations/source/60286.jpg"
   },
   {
     nom: "Flaine",
     departement: "Haute-Savoie",
-    photo: ""
+    photo: "https://www.dronestagr.am/wp-content/uploads/2015/02/flaine-scaled.jpg"
   },
   {
     nom: "Samoëns",
     departement: "Haute-Savoie",
-    photo: ""
-  }
-
+    photo: "https://en.ski-france.com/media/cache/gallery_default_940-664_80/218386-Samo%C3%ABns-ski-resort-.jpg"
+  },
 
   {
     nom: "Serre Chevalier",
     departement: "Hautes-Alpes",
-    photo: ""
+    photo: "https://www.compagniedesalpes.com/sites/default/files/styles/carousel_slide/public/brand/slides/2020-10/SERRE-_3_0.jpg?itok=_8ieDtGA"
   },
   {
     nom: "Montgenèvre",
     departement: "Hautes-Alpes",
-    photo: ""
+    photo: "https://www.iloveski.org/wp-content/uploads/2019/02/montgenevre-france-1068x611.jpg"
   }
-
 ];
+
 
 const liste = document.getElementById("liste-stations");
 
