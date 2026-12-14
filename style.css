@@ -54,8 +54,9 @@ nav a:hover {
 
 /* ACCUEIL */
 .hero {
-  background:
-    linear-gradient(120deg, #071a33 5%, #103e67 55%, #145b91 100%);
+ background:
+  linear-gradient(rgba(7, 26, 51, 0.48), rgba(7, 26, 51, 0.65)),
+  url("TON-IMAGE-DE-MONTAGNE") center 45% / cover no-repeat;
   color: white;
   text-align: center;
   padding: 125px 20px;
