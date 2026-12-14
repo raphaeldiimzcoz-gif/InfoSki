@@ -307,3 +307,21 @@ footer {
 .station-contenu a:hover {
   color: #42b7f5;
 }
+/* PHOTO SUR LA FICHE STATION */
+.photo-station {
+  width: 100%;
+  height: 320px;
+  margin: 24px auto 28px;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 12px 30px rgba(7, 26, 51, 0.18);
+}
+
+@media (max-width: 700px) {
+  .photo-station {
+    height: 210px;
+    border-radius: 14px;
+  }
+}
