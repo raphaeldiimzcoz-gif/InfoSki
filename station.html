@@ -113,6 +113,44 @@
   </button>
   <p id="follow-message"></p>
 </div>
+  <section class="avis-section" id="section-avis">
+  <h2>⭐ Avis sur <span id="avis-nom-station">cette station</span></h2>
+
+  <p>Partage ton expérience et consulte les avis des autres skieurs !</p>
+
+  <form id="avis-form" class="avis-form">
+    <label for="avis-note">Ta note :</label>
+    <select id="avis-note" required>
+      <option value="">Choisir une note</option>
+      <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+      <option value="4">⭐⭐⭐⭐ Très bien</option>
+      <option value="3">⭐⭐⭐ Bien</option>
+      <option value="2">⭐⭐ Moyen</option>
+      <option value="1">⭐ Décevant</option>
+    </select>
+
+    <label for="avis-commentaire">Ton commentaire :</label>
+    <textarea
+      id="avis-commentaire"
+      minlength="10"
+      maxlength="1000"
+      placeholder="Raconte ton expérience dans cette station..."
+      required></textarea>
+
+    <button type="submit" id="avis-bouton">
+      Publier mon avis
+    </button>
+  </form>
+
+  <p id="avis-message" class="avis-message"></p>
+
+  <div id="avis-resume" class="avis-resume"></div>
+
+  <h3>Les avis des skieurs</h3>
+  <div id="liste-avis">
+    Chargement des avis...
+  </div>
+</section>
 
   <div class="grid">
 
@@ -1941,7 +1979,150 @@
 
   verifierSuivi();
 </script>
+<script>
+  const avisForm = document.getElementById("avis-form");
+  const avisNote = document.getElementById("avis-note");
+  const avisCommentaire = document.getElementById("avis-commentaire");
+  const avisMessage = document.getElementById("avis-message");
+  const avisResume = document.getElementById("avis-resume");
+  const listeAvis = document.getElementById("liste-avis");
+  const avisBouton = document.getElementById("avis-bouton");
 
+  document.getElementById("avis-nom-station").textContent = nom;
+
+  let monAvisId = null;
+
+  function afficherMessageAvis(message) {
+    avisMessage.textContent = message;
+  }
+
+  async function chargerAvis() {
+    const { data, error } = await supabaseClient
+      .from("station_reviews")
+      .select("id, user_id, rating, comment, created_at")
+      .eq("station_name", nom)
+      .order("created_at", { ascending: false });
+
+    if (error) {
+      listeAvis.textContent = "Impossible de charger les avis.";
+      console.error(error);
+      return;
+    }
+
+    if (!data || data.length === 0) {
+      avisResume.textContent = "Aucun avis pour le moment.";
+      listeAvis.textContent = "Sois le premier à donner ton avis !";
+    } else {
+      const moyenne = data.reduce((total, avis) => total + avis.rating, 0) / data.length;
+
+      avisResume.textContent =
+        "⭐ " + moyenne.toFixed(1) + "/5 — " + data.length + " avis";
+
+      listeAvis.innerHTML = "";
+
+      data.forEach((avis) => {
+        const article = document.createElement("article");
+        article.className = "avis-item";
+
+        const etoiles = document.createElement("div");
+        etoiles.className = "avis-stars";
+        etoiles.textContent = "★".repeat(avis.rating) + "☆".repeat(5 - avis.rating);
+
+        const commentaire = document.createElement("p");
+        commentaire.textContent = avis.comment;
+
+        const date = document.createElement("small");
+        date.className = "avis-date";
+        date.textContent = new Date(avis.created_at).toLocaleDateString("fr-FR");
+
+        article.append(etoiles, commentaire, date);
+
+        listeAvis.appendChild(article);
+      });
+    }
+
+    const { data: { user } } = await supabaseClient.auth.getUser();
+
+    if (user) {
+      const monAvis = data.find(avis => avis.user_id === user.id);
+
+      if (monAvis) {
+        monAvisId = monAvis.id;
+        avisNote.value = String(monAvis.rating);
+        avisCommentaire.value = monAvis.comment;
+        avisBouton.textContent = "Modifier mon avis";
+      } else {
+        monAvisId = null;
+        avisBouton.textContent = "Publier mon avis";
+      }
+    }
+  }
+
+  avisForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    afficherMessageAvis("");
+
+    const { data: { user } } = await supabaseClient.auth.getUser();
+
+    if (!user) {
+      afficherMessageAvis("Connecte-toi pour publier un avis.");
+      return;
+    }
+
+    if (!user.email_confirmed_at) {
+      afficherMessageAvis("Confirme ton adresse e-mail avant de publier un avis.");
+      return;
+    }
+
+    const note = Number(avisNote.value);
+    const commentaire = avisCommentaire.value.trim();
+
+    if (!note || commentaire.length < 10 || commentaire.length > 1000) {
+      afficherMessageAvis("Choisis une note et écris un commentaire de 10 à 1 000 caractères.");
+      return;
+    }
+
+    avisBouton.disabled = true;
+
+    let resultat;
+
+    if (monAvisId) {
+      resultat = await supabaseClient
+        .from("station_reviews")
+        .update({
+          rating: note,
+          comment: commentaire,
+          updated_at: new Date().toISOString()
+        })
+        .eq("id", monAvisId)
+        .eq("user_id", user.id);
+    } else {
+      resultat = await supabaseClient
+        .from("station_reviews")
+        .insert({
+          user_id: user.id,
+          station_name: nom,
+          rating: note,
+          comment: commentaire
+        });
+    }
+
+    avisBouton.disabled = false;
+
+    if (resultat.error) {
+      afficherMessageAvis("Impossible d'enregistrer l'avis : " + resultat.error.message);
+      return;
+    }
+
+    afficherMessageAvis("Ton avis a bien été enregistré !");
+    avisForm.reset();
+    await chargerAvis();
+  });
+
+  chargerAvis();
+</script>
+  
 <p><a href="mentions-legales.html">Mentions légales</a></p>
 <p><a href="confidentialite.html">Politique de confidentialité</a></p>
 
