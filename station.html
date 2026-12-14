@@ -1253,6 +1253,58 @@
     Consulter le plan des pistes
   </a>
 </article>
+  <article class="station" id="enneigement-serre-chevalier" hidden>
+  <h3>❄️ Enneigement de Serre Chevalier</h3>
+
+  <p>
+    Consultez les hauteurs de neige et les conditions
+    météo du domaine skiable.
+  </p>
+
+  <a href="https://www.serre-chevalier.com/fr/meteo"
+     target="_blank" rel="noopener">
+    Voir la météo et l'enneigement en direct
+  </a>
+</article>
+  <article class="station" id="ouvertures-serre-chevalier" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de Serre Chevalier</h3>
+
+  <p>
+    Consultez les pistes ouvertes et fermées ainsi que
+    l'état des remontées mécaniques en temps réel.
+  </p>
+
+  <a href="https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+     target="_blank" rel="noopener">
+    Voir les ouvertures en direct
+  </a>
+</article>
+  <article class="station" id="webcams-serre-chevalier" hidden>
+  <h3>📷 Webcams de Serre Chevalier</h3>
+
+  <p>
+    Découvrez les panoramas et les conditions météo
+    en direct depuis les différents secteurs du domaine.
+  </p>
+
+  <a href="https://www.serre-chevalier.com/fr/live/webcam-live-serre-chevalier-vallee-briancon"
+     target="_blank" rel="noopener">
+    Voir les webcams en direct
+  </a>
+</article>
+  <article class="station" id="plan-serre-chevalier" hidden>
+  <h3>🗺️ Plan des pistes de Serre Chevalier</h3>
+
+  <p>
+    Retrouvez le plan interactif du domaine skiable
+    et les différents secteurs de Serre Chevalier.
+  </p>
+
+  <a href="https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
+     target="_blank" rel="noopener">
+    Consulter le plan des pistes
+  </a>
+</article>
 
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -1292,6 +1344,12 @@ document.getElementById("plan-tignes").hidden = !estTignes;
 document.getElementById("ouvertures-valloire").hidden = !estValloire;
 document.getElementById("webcams-valloire").hidden = !estValloire;
 document.getElementById("plan-valloire").hidden = !estValloire;
+
+  const estSerreChevalier = nomNormalise === "serre chevalier";
+document.getElementById("enneigement-serre-chevalier").hidden = !estSerreChevalier;
+document.getElementById("ouvertures-serre-chevalier").hidden = !estSerreChevalier;
+document.getElementById("webcams-serre-chevalier").hidden = !estSerreChevalier;
+document.getElementById("plan-serre-chevalier").hidden = !estSerreChevalier;s
 
   const estSamoens = nomNormalise === "samoëns";
 document.getElementById("enneigement-samoens").hidden = !estSamoens;
