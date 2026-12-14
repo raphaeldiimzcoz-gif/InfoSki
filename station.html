@@ -1377,6 +1377,15 @@
 
   const nomNormalise = nom.trim().toLowerCase();
 
+  const photosStations = {
+  "les 2 alpes": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=85"
+};
+
+const photoStation = document.getElementById("photo-station");
+
+if (photosStations[nomNormalise]) {
+  photoStation.style.backgroundImage = `url("${photosStations[nomNormalise]}")`;
+}
   document.getElementById("nom-station").textContent = nom;
   document.getElementById("departement").textContent = departement;
   document.title = nom + " - InfoSki";
