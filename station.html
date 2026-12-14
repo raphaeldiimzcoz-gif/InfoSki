@@ -75,9 +75,9 @@
   gtag('config', 'G-0CNM5YVM4N');
 </script>
   <script>
-  const parametres = new URLSearchParams(window.location.search);
-  const nomStation = parametres.get("nom") || "Station de ski";
-  const departement = parametres.get("departement") || "Alpes";
+ const parametresSEO = new URLSearchParams(window.location.search);
+const nomStationSEO = parametresSEO.get("nom") || "Station de ski";
+const departementSEO = parametresSEO.get("departement") || "Alpes";
 
   document.title = `${nomStation} : météo, enneigement et webcams | InfoSki`;
 
