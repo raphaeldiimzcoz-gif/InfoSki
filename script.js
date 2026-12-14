@@ -43,12 +43,16 @@ stations.forEach(station => {
 
   
 carte.innerHTML = `
-  <h3>${station.nom}</h3>
-  <p>${station.departement}</p>
-  <p>Découvrez les informations de cette station.</p>
-  <a href="station.html?nom=${encodeURIComponent(station.nom)}&departement=${encodeURIComponent(station.departement)}">
-    Voir la fiche →
-  </a>
+  <div class="station-photo"></div>
+  <div class="station-contenu">
+    <h3>${station.nom}</h3>
+    <p class="station-departement">${station.departement}</p>
+    <p>Découvrez les informations de cette station.</p>
+    <a href="station.html?nom=${encodeURIComponent(station.nom)}&departement=${encodeURIComponent(station.departement)}">
+      Voir la fiche →
+    </a>
+  </div>
+`;
 `;
 
 
