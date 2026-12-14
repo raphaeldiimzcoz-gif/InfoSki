@@ -735,6 +735,56 @@
     Voir le plan des pistes
   </a>
 </article>
+  <article class="station" id="enneigement-alpe" hidden>
+  <h3>❄️ Enneigement de l'Alpe d'Huez</h3>
+  <p>
+    Consultez les informations sur l'enneigement
+    et les conditions du domaine skiable.
+  </p>
+  <a href="https://live.aten-altitude.com/alpehuez/"
+     target="_blank" rel="noopener">
+    Voir les informations neige en direct
+  </a>
+</article>
+  <article class="station" id="ouvertures-alpe" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de l'Alpe d'Huez</h3>
+
+  <p>
+    Consultez les pistes ouvertes et fermées ainsi que
+    l'état des remontées mécaniques.
+  </p>
+
+  <a href="https://skipass.alpedhuez.com/horaires-remontees-mecaniques/"
+     target="_blank" rel="noopener">
+    Voir les ouvertures en direct
+  </a>
+</article>
+  <article class="station" id="webcams-alpe" hidden>
+  <h3>📷 Webcams de l'Alpe d'Huez</h3>
+
+  <p>
+    Consultez les images en direct de la station,
+    des pistes et des sommets.
+  </p>
+
+  <a href="https://skipass.alpedhuez.com/webcam-domaine/"
+     target="_blank" rel="noopener">
+    Voir toutes les webcams
+  </a>
+</article>
+  <article class="station" id="plan-alpe" hidden>
+  <h3>🗺️ Plan des pistes de l'Alpe d'Huez</h3>
+
+  <p>
+    Consultez le plan officiel du domaine skiable
+    pour la saison 2026-2027.
+  </p>
+
+  <a href="https://skipass.alpedhuez.com/wp-content/uploads/2026/11/plan-des-pistes-2026-27.pdf"
+     target="_blank" rel="noopener">
+    📥 Voir le plan officiel des pistes
+  </a>
+</article>
   
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -774,6 +824,12 @@ document.getElementById("plan-tignes").hidden = !estTignes;
 document.getElementById("ouvertures-valloire").hidden = !estValloire;
 document.getElementById("webcams-valloire").hidden = !estValloire;
 document.getElementById("plan-valloire").hidden = !estValloire;
+
+  const estAlpe = nomNormalise === "alpe d'huez";
+document.getElementById("enneigement-alpe").hidden = !estAlpe;
+document.getElementById("ouvertures-alpe").hidden = !estAlpe;
+document.getElementById("webcams-alpe").hidden = !estAlpe;
+document.getElementById("plan-alpe").hidden = !estAlpe;
 
   const estAutrans = nomNormalise === "autrans-méaudre";
 document.getElementById("ouvertures-autrans").hidden = !estAutrans;
