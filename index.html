@@ -45,7 +45,55 @@
 >
       <div id="liste-stations" class="grid"></div>
     </section>
+<section id="espace-utilisateur" class="about">
+  <h2>Mon espace InfoSki 👤</h2>
 
+  <div id="auth-form">
+    <h3>Créer un compte</h3>
+
+    <input
+      type="text"
+      id="username"
+      placeholder="Ton pseudonyme"
+      autocomplete="username"
+    >
+
+    <input
+      type="email"
+      id="email"
+      placeholder="Ton adresse e-mail"
+      autocomplete="email"
+    >
+
+    <input
+      type="password"
+      id="password"
+      placeholder="Ton mot de passe"
+      autocomplete="new-password"
+    >
+
+    <button type="button" id="signup-button">
+      Créer mon compte
+    </button>
+
+    <hr>
+
+    <h3>Déjà inscrit ?</h3>
+
+    <button type="button" id="login-button">
+      Me connecter
+    </button>
+
+    <p id="auth-message"></p>
+  </div>
+
+  <div id="user-info" hidden>
+    <p id="welcome-message"></p>
+    <button type="button" id="logout-button">
+      Me déconnecter
+    </button>
+  </div>
+</section>
     <section id="apropos" class="about">
       <h2>À propos d'InfoSki</h2>
       <p>InfoSki vous aide à choisir votre station grâce aux informations sur la neige, la météo et les pistes.</p>
