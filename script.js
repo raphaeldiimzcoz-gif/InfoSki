@@ -98,7 +98,37 @@ async function afficherUtilisateur(user) {
     userInfo.hidden = true;
   }
 }
+// Afficher les stations suivies
+async function afficherStationsSuivies(user) {
+  const conteneur = document.getElementById("mes-stations");
 
+  conteneur.textContent = "Chargement de tes stations...";
+
+  const { data, error } = await supabaseClient
+    .from("followed_stations")
+    .select("station_name")
+    .eq("user_id", user.id)
+    .order("station_name");
+
+  if (error) {
+    conteneur.textContent = "Impossible de charger tes stations.";
+    console.error(error);
+    return;
+  }
+
+  if (!data || data.length === 0) {
+    conteneur.textContent = "Tu ne suis encore aucune station.";
+    return;
+  }
+
+  conteneur.innerHTML = "";
+
+  data.forEach(station => {
+    const ligne = document.createElement("p");
+    ligne.textContent = "⭐ " + station.station_name;
+    conteneur.appendChild(ligne);
+  });
+}
 // Création de compte
 signupButton.addEventListener("click", async () => {
   const username = document.getElementById("username").value.trim();
