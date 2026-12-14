@@ -1,6 +1,10 @@
 
 const stations = [
-  { nom: "Les 2 Alpes", departement: "Isère" },
+{
+  nom: "Les 2 Alpes",
+  departement: "Isère",
+  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+},
   { nom: "Alpe d'Huez", departement: "Isère" },
   { nom: "Chamrousse", departement: "Isère" },
   { nom: "Les 7 Laux", departement: "Isère" },
@@ -53,10 +57,15 @@ carte.innerHTML = `
     </a>
   </div>
 `;
-`;
 
+if (station.photo) {
+  carte.querySelector(".station-photo").style.backgroundImage =
+    `url("${station.photo}")`;
+  carte.querySelector(".station-photo").style.backgroundSize = "cover";
+  carte.querySelector(".station-photo").style.backgroundPosition = "center";
+}
 
-  liste.appendChild(carte);
+liste.appendChild(carte);
 });
 
 const recherche = document.getElementById("recherche");
