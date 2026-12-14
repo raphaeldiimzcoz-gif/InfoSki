@@ -1611,8 +1611,7 @@
 
   document.getElementById("nom-station").textContent = nom;
   document.getElementById("departement").textContent = departement;
-  document.title = nom + " - InfoSki";
-
+document.title = nom + " : météo, enneigement et webcams | InfoSki";
   const estTignes = nomNormalise === "tignes";
   console.log("Nom de la station :", nom);
   console.log("Tignes détecté :", estTignes);
@@ -1633,6 +1632,7 @@
   const estMontgenevre = nomNormalise === "montgenèvre";
   document.getElementById("enneigement-montgenevre").hidden = !estMontgenevre;
   document.getElementById("ouvertures-montgenevre").hidden = !estMontgenevre;
+
   document.getElementById("webcams-montgenevre").hidden = !estMontgenevre;
   document.getElementById("plan-montgenevre").hidden = !estMontgenevre;
 
