@@ -74,15 +74,16 @@
 
   gtag('config', 'G-0CNM5YVM4N');
 </script>
-  <script>
- const parametresSEO = new URLSearchParams(window.location.search);
-const nomStationSEO = parametresSEO.get("nom") || "Station de ski";
-const departementSEO = parametresSEO.get("departement") || "Alpes";
 
-  document.title = `${nomStation} : météo, enneigement et webcams | InfoSki`;
+<script>
+  const parametresSEO = new URLSearchParams(window.location.search);
+  const nomStationSEO = parametresSEO.get("nom") || "Station de ski";
+  const departementSEO = parametresSEO.get("departement") || "Alpes";
+
+  document.title = `${nomStationSEO} : météo, enneigement et webcams | InfoSki`;
 
   const descriptionSEO =
-    `Consultez l'enneigement, la météo, les pistes ouvertes et les webcams de ${nomStation}, dans les ${departement}, avec InfoSki.`;
+    `Consultez l'enneigement, la météo, les pistes ouvertes et les webcams de ${nomStationSEO}, dans les ${departementSEO}, avec InfoSki.`;
 
   document.querySelector('meta[name="description"]')
     .setAttribute("content", descriptionSEO);
@@ -91,11 +92,12 @@ const departementSEO = parametresSEO.get("departement") || "Alpes";
   canonique.rel = "canonical";
   canonique.href = window.location.origin +
     window.location.pathname +
-    "?nom=" + encodeURIComponent(nomStation) +
-    "&departement=" + encodeURIComponent(departement);
+    "?nom=" + encodeURIComponent(nomStationSEO) +
+    "&departement=" + encodeURIComponent(departementSEO);
 
   document.head.appendChild(canonique);
 </script>
+
 </head>
 
 <body>
