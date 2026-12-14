@@ -66,3 +66,118 @@ recherche.addEventListener("input", () => {
     carte.style.display = nom.includes(terme) ? "block" : "none";
   });
 });
+// =================================
+// ESPACE UTILISATEUR INFOSKI
+// =================================
+
+const authForm = document.getElementById("auth-form");
+const userInfo = document.getElementById("user-info");
+const authMessage = document.getElementById("auth-message");
+
+const signupButton = document.getElementById("signup-button");
+const loginButton = document.getElementById("login-button");
+const logoutButton = document.getElementById("logout-button");
+
+async function afficherUtilisateur(user) {
+  if (user) {
+    authForm.hidden = true;
+    userInfo.hidden = false;
+
+    const { data } = await supabaseClient
+      .from("profiles")
+      .select("username")
+      .eq("id", user.id)
+      .maybeSingle();
+
+    document.getElementById("welcome-message").textContent =
+      "Bienvenue sur InfoSki, " +
+      (data?.username || "Skieur") +
+      " !";
+  } else {
+    authForm.hidden = false;
+    userInfo.hidden = true;
+  }
+}
+
+// Création de compte
+signupButton.addEventListener("click", async () => {
+  const username = document.getElementById("username").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+
+  if (!username || !email || !password) {
+    authMessage.textContent = "Merci de remplir tous les champs.";
+    return;
+  }
+
+  if (password.length < 8) {
+    authMessage.textContent =
+      "Le mot de passe doit contenir au moins 8 caractères.";
+    return;
+  }
+
+  authMessage.textContent = "Création du compte en cours...";
+
+  const { error } = await supabaseClient.auth.signUp({
+    email,
+    password,
+    options: {
+      data: { username },
+      emailRedirectTo: window.location.origin
+    }
+  });
+
+  if (error) {
+    authMessage.textContent = error.message;
+  } else {
+    authMessage.textContent =
+      "Compte créé ! Vérifie ta boîte mail pour confirmer ton adresse.";
+  }
+});
+
+// Connexion
+loginButton.addEventListener("click", async () => {
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+
+  if (!email || !password) {
+    authMessage.textContent =
+      "Indique ton adresse e-mail et ton mot de passe.";
+    return;
+  }
+
+  authMessage.textContent = "Connexion en cours...";
+
+  const { data, error } = await supabaseClient.auth.signInWithPassword({
+    email,
+    password
+  });
+
+  if (error) {
+    authMessage.textContent = error.message;
+  } else {
+    authMessage.textContent = "";
+    await afficherUtilisateur(data.user);
+  }
+});
+
+// Déconnexion
+logoutButton.addEventListener("click", async () => {
+  const { error } = await supabaseClient.auth.signOut();
+
+  if (error) {
+    authMessage.textContent = error.message;
+  } else {
+    afficherUtilisateur(null);
+  }
+});
+
+// Vérifier si un utilisateur est déjà connecté
+supabaseClient.auth.getSession().then(({ data }) => {
+  afficherUtilisateur(data.session?.user || null);
+});
+
+// Suivre les changements de connexion
+supabaseClient.auth.onAuthStateChange((_event, session) => {
+  afficherUtilisateur(session?.user || null);
+});
