@@ -881,7 +881,15 @@ const stations = {
       console.error("Erreur météo :", erreur);
     }
   }
+<script>
+  const SUPABASE_URL = "https://sfhpsbukpvkdqzuqlhvb.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_auV7diL9UE-SIQip32wrGw_VLF1bl_c";
 
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+</script>
   chargerMeteo();
 </script>
 <p><a href="mentions-legales.html">Mentions légales</a></p>
