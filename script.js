@@ -5,38 +5,152 @@ const stations = [
   departement: "Isère",
   photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
 },
-  { nom: "Alpe d'Huez", departement: "Isère" },
-  { nom: "Chamrousse", departement: "Isère" },
-  { nom: "Les 7 Laux", departement: "Isère" },
-  { nom: "Villard-de-Lans", departement: "Isère" },
-  { nom: "Autrans-Méaudre", departement: "Isère" },
+  {
+  nom: "Alpe d'Huez",
+  departement: "Isère",
+  photo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
+},
+  {
+  nom: "Chamrousse",
+  departement: "Isère",
+  photo: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Les 7 Laux",
+  departement: "Isère",
+  photo: "https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Villard-de-Lans",
+  departement: "Isère",
+  photo: "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80"
+},
+{
+  nom: "Autrans-Méaudre",
+  departement: "Isère",
+  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Tignes",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
+},
+  {
+  nom: "Val d'Isère",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Les Arcs",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+},
+{
+  nom: "La Plagne",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
+}, 
+{
+  nom: "Val Thorens",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
+},  
+{
+  nom: "Méribel",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Courchevel",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Les Menuires",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Les Saisies",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Val Cenis",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
+},
+  {
+  nom: "La Norma",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+},
+  {
+  nom: "Aussois",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Valloire",
+  departement: "Savoie",
+  photo: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80"
+},
 
-  { nom: "Tignes", departement: "Savoie" },
-  { nom: "Val d'Isère", departement: "Savoie" },
-  { nom: "Les Arcs", departement: "Savoie" },
-  { nom: "La Plagne", departement: "Savoie" },
-  { nom: "Val Thorens", departement: "Savoie" },
-  { nom: "Méribel", departement: "Savoie" },
-  { nom: "Courchevel", departement: "Savoie" },
-  { nom: "Les Menuires", departement: "Savoie" },
-  { nom: "Les Saisies", departement: "Savoie" },
-  { nom: "Val Cenis", departement: "Savoie" },
-  { nom: "La Norma", departement: "Savoie" },
-  { nom: "Aussois", departement: "Savoie" },
-  { nom: "Valloire", departement: "Savoie" },
-
-  { nom: "Chamonix", departement: "Haute-Savoie" },
-  { nom: "Megève", departement: "Haute-Savoie" },
-  { nom: "Avoriaz", departement: "Haute-Savoie" },
-  { nom: "Morzine", departement: "Haute-Savoie" },
-  { nom: "Les Gets", departement: "Haute-Savoie" },
-  { nom: "La Clusaz", departement: "Haute-Savoie" },
-  { nom: "Le Grand-Bornand", departement: "Haute-Savoie" },
-  { nom: "Flaine", departement: "Haute-Savoie" },
-  { nom: "Samoëns", departement: "Haute-Savoie" },
-
-  { nom: "Serre Chevalier", departement: "Hautes-Alpes" },
-  { nom: "Montgenèvre", departement: "Hautes-Alpes" }
+ {
+  nom: "Chamonix",
+  departement: "Haute-Savoie",
+  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Megève",
+  departement: "Haute-Savoie",
+  photo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Avoriaz",
+  departement: "Haute-Savoie",
+  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Morzine",
+  departement: "Haute-Savoie",
+  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Les Gets",
+  departement: "Haute-Savoie",
+  photo: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "La Clusaz",
+  departement: "Haute-Savoie",
+  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Le Grand-Bornand",
+  departement: "Haute-Savoie",
+  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+},
+  {
+  nom: "Flaine",
+  departement: "Haute-Savoie",
+  photo: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80"
+},
+  {
+  nom: "Samoëns",
+  departement: "Haute-Savoie",
+  photo: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Serre Chevalier",
+  departement: "Hautes-Alpes",
+  photo: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
+},
+ {
+  nom: "Montgenèvre",
+  departement: "Hautes-Alpes",
+  photo: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+},
 ];
 
 const liste = document.getElementById("liste-stations");
