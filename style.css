@@ -11,9 +11,9 @@ html {
 
 body {
   font-family: Arial, sans-serif;
-  background: #f1f6fb;
+  background: #f2f7fc;
   color: #17243b;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 /* NAVIGATION */
@@ -26,18 +26,20 @@ header {
   align-items: center;
   gap: 25px;
   flex-wrap: wrap;
-  box-shadow: 0 4px 18px #071a3320;
+  box-shadow: 0 5px 25px #071a3325;
+  position: relative;
+  z-index: 2;
 }
 
 .logo {
-  font-size: 28px;
+  font-size: 30px;
   font-weight: bold;
   letter-spacing: 0.5px;
 }
 
 nav {
   display: flex;
-  gap: 22px;
+  gap: 12px;
   flex-wrap: wrap;
 }
 
@@ -45,42 +47,50 @@ nav a {
   color: white;
   text-decoration: none;
   font-weight: bold;
-  transition: color 0.2s;
+  padding: 9px 13px;
+  border-radius: 22px;
+  transition: 0.25s;
 }
 
 nav a:hover {
+  background: #ffffff18;
   color: #65c8ff;
 }
 
 /* ACCUEIL */
 .hero {
- background:
-  linear-gradient(rgba(7, 26, 51, 0.48), rgba(7, 26, 51, 0.65)),
-  url("TON-IMAGE-DE-MONTAGNE") center 45% / cover no-repeat;
+  background:
+    linear-gradient(90deg, #071a33b8, #071a3350),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b")
+    center 48% / cover no-repeat;
   color: white;
   text-align: center;
-  padding: 125px 20px;
-  position: relative;
-  overflow: hidden;
+  padding: 145px 20px;
+  min-height: 510px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 .surtitle {
   color: #8bd8ff;
   font-weight: bold;
-  letter-spacing: 3px;
+  letter-spacing: 4px;
   margin-bottom: 20px;
   font-size: 14px;
 }
 
 .hero h1 {
-  font-size: clamp(38px, 6vw, 68px);
+  font-size: clamp(38px, 6vw, 70px);
   line-height: 1.15;
   margin-bottom: 22px;
+  text-shadow: 0 3px 15px #00000055;
 }
 
 .hero p {
   font-size: 19px;
-  line-height: 1.7;
+  max-width: 650px;
 }
 
 .button {
@@ -88,29 +98,29 @@ nav a:hover {
   margin-top: 32px;
   background: #42b7f5;
   color: #071a33;
-  padding: 15px 30px;
+  padding: 15px 32px;
   border-radius: 30px;
   text-decoration: none;
   font-weight: bold;
-  box-shadow: 0 6px 18px #00000025;
+  box-shadow: 0 7px 22px #00000035;
   transition: 0.25s;
 }
 
 .button:hover {
   background: white;
-  transform: translateY(-3px);
+  transform: translateY(-4px);
 }
 
 /* STATIONS */
 .stations,
 .about {
-  padding: 75px 8%;
+  padding: 85px 8%;
   text-align: center;
 }
 
 .stations h2,
 .about h2 {
-  font-size: clamp(27px, 4vw, 36px);
+  font-size: clamp(28px, 4vw, 39px);
   margin-bottom: 15px;
   color: #0b3157;
 }
@@ -122,41 +132,43 @@ nav a:hover {
 }
 
 #recherche {
-  width: min(100%, 460px);
-  padding: 15px 20px;
-  margin-top: 28px;
+  width: min(100%, 500px);
+  padding: 17px 22px;
+  margin-top: 32px;
   border: 1px solid #d5e2ef;
   border-radius: 30px;
   font-size: 16px;
   outline: none;
-  box-shadow: 0 4px 15px #071a330c;
+  background: white;
+  box-shadow: 0 5px 20px #071a3310;
+  transition: 0.25s;
 }
 
 #recherche:focus {
   border-color: #42b7f5;
-  box-shadow: 0 0 0 3px #42b7f525;
+  box-shadow: 0 0 0 4px #42b7f525;
 }
 
 .grid {
-  margin-top: 38px;
+  margin-top: 42px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 24px;
+  gap: 25px;
 }
 
 .station {
   background: white;
-  padding: 27px;
-  border-radius: 17px;
-  box-shadow: 0 5px 22px #071a3310;
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px #071a3310;
   text-align: left;
-  border: 1px solid #e8eff6;
+  border: 1px solid #e4edf5;
   transition: transform 0.25s, box-shadow 0.25s;
 }
 
 .station:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 28px #071a3320;
+  transform: translateY(-6px);
+  box-shadow: 0 15px 32px #071a3320;
 }
 
 .station h3 {
@@ -170,27 +182,33 @@ nav a:hover {
 }
 
 #espace-utilisateur {
-  background: #eaf4fc;
+  background: linear-gradient(135deg, #eaf4fc, #dceefa);
 }
 
 #auth-form,
 #user-info {
   max-width: 520px;
-  margin: 30px auto 0;
-  padding: 28px;
+  margin: 32px auto 0;
+  padding: 32px;
   background: white;
-  border-radius: 18px;
-  box-shadow: 0 5px 22px #071a3310;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px #071a3312;
 }
 
 #auth-form input {
   display: block;
   width: 100%;
-  margin: 14px 0;
-  padding: 14px;
+  margin: 15px 0;
+  padding: 15px;
   border: 1px solid #d5e2ef;
-  border-radius: 9px;
+  border-radius: 10px;
   font-size: 15px;
+  outline: none;
+}
+
+#auth-form input:focus {
+  border-color: #42b7f5;
+  box-shadow: 0 0 0 3px #42b7f525;
 }
 
 #auth-form button,
@@ -198,17 +216,18 @@ nav a:hover {
   background: #145b91;
   color: white;
   border: none;
-  border-radius: 9px;
-  padding: 13px 22px;
-  margin-top: 12px;
+  border-radius: 25px;
+  padding: 14px 25px;
+  margin-top: 13px;
   font-weight: bold;
   cursor: pointer;
-  transition: 0.2s;
+  transition: 0.25s;
 }
 
 #auth-form button:hover,
 #user-info button:hover {
   background: #42a9e8;
+  transform: translateY(-2px);
 }
 
 #auth-message {
@@ -220,29 +239,35 @@ footer {
   background: #071a33;
   color: white;
   text-align: center;
-  padding: 28px 20px;
+  padding: 32px 20px;
 }
 
 /* MOBILE */
 @media (max-width: 700px) {
   header {
-    padding: 18px 5%;
+    padding: 20px 5%;
     justify-content: center;
     text-align: center;
   }
 
   nav {
     justify-content: center;
-    gap: 12px 18px;
+    gap: 8px;
+  }
+
+  nav a {
+    padding: 7px 10px;
+    font-size: 14px;
   }
 
   .hero {
-    padding: 85px 20px;
+    padding: 95px 20px;
+    min-height: 420px;
   }
 
   .stations,
   .about {
-    padding: 55px 5%;
+    padding: 60px 5%;
   }
 
   .grid {
