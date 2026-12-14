@@ -88,15 +88,17 @@ async function afficherUtilisateur(user) {
       .select("username")
       .eq("id", user.id)
       .maybeSingle();
+document.getElementById("welcome-message").textContent =
+  "Bienvenue sur InfoSki, " +
+  (data?.username || "Skieur") +
+  " !";
 
-    document.getElementById("welcome-message").textContent =
-      "Bienvenue sur InfoSki, " +
-      (data?.username || "Skieur") +
-      " !";
-  } else {
-    authForm.hidden = false;
-    userInfo.hidden = true;
-  }
+await afficherStationsSuivies(user);
+
+} else {
+  authForm.hidden = false;
+  userInfo.hidden = true;
+}
 }
 // Afficher les stations suivies
 async function afficherStationsSuivies(user) {
