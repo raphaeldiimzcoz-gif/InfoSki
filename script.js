@@ -23,14 +23,13 @@ const stations = [
   {
     nom: "Villard-de-Lans",
     departement: "Isère",
-    photo: "https://www.villarddelans-correnconenvercors.com/app/uploads/villarddelanscorrencon/2021/08/thumbs/carolesavary-paysage-village-hiver-drone-4-1920x960.jpg"
+    photo: "https://www.france-voyage.com/visuals/communes/villard-de-lans-13527-2_w100.webp"
   },
   {
     nom: "Autrans-Méaudre",
     departement: "Isère",
     photo: "https://www.autrans-location.com/wp-content/uploads/2025/11/ski-de-fond-vercors-25.jpg"
   },
-
   {
     nom: "Tignes",
     departement: "Savoie",
@@ -69,7 +68,7 @@ const stations = [
   {
     nom: "Les Menuires",
     departement: "Savoie",
-    photo: "https://asset-prod.france.fr/xlarge_Les_Menuires_3_Vallees_Janoka82_Getty_Images_f9168b40ab.jpg"
+    photo: "https://asset-prod.france.fr/xlarge_Les_Menuires_3_Val_3_Vallees_Janoka82_Getty_Images_f9168b40ab.jpg"
   },
   {
     nom: "Les Saisies",
@@ -94,9 +93,8 @@ const stations = [
   {
     nom: "Valloire",
     departement: "Savoie",
-    photo: "https://media.schneemenschen.de/gallery/schneemenschen/entity/gallery/60f80ffe4c9d593f22fcd3d3/203462_valloire_ort.jpg"
+    photo: "https://static.valloire.net/app/uploads/2026/03/pieds-dans-le-videapernet-otvalloire-hd-241224-041-1600x900.jpg"
   },
-
   {
     nom: "Chamonix",
     departement: "Haute-Savoie",
@@ -120,7 +118,7 @@ const stations = [
   {
     nom: "Les Gets",
     departement: "Haute-Savoie",
-    photo: "https://www.lesgets.com/app/uploads/2022/09/2022_01_10_rue_centre_village_neige_fraiche_LesGets_Laura_Bureau_6830_LD-1.jpg"
+    photo: "https://woody.cloudly.space/app/uploads/lesgets/2026/08/thumbs/20701/ratio_2_1_medium/2020-12-03-drone-village-neige-hd-lesgets-mel-carle-dji-0823-640x320.webp"
   },
   {
     nom: "La Clusaz",
@@ -130,7 +128,7 @@ const stations = [
   {
     nom: "Le Grand-Bornand",
     departement: "Haute-Savoie",
-    photo: "https://docs.ski-planet.com/stations/source/60286.jpg"
+    photo: "https://woody.cloudly.space/app/uploads/legrandbornand/2025/10/thumbs/H22_Vue-village_-T.Vattard-Le-Grand-Bornand-Tourisme_007-1920x640-crop-1759310880.webp"
   },
   {
     nom: "Flaine",
@@ -142,11 +140,10 @@ const stations = [
     departement: "Haute-Savoie",
     photo: "https://en.ski-france.com/media/cache/gallery_default_940-664_80/218386-Samo%C3%ABns-ski-resort-.jpg"
   },
-
   {
     nom: "Serre Chevalier",
     departement: "Hautes-Alpes",
-    photo: "https://www.compagniedesalpes.com/sites/default/files/styles/carousel_slide/public/brand/slides/2020-10/SERRE-_3_0.jpg?itok=_8ieDtGA"
+    photo: "https://www.serre-chevalier.com/sites/default/files/styles/1920_720/public/2026-05/hiver2026-2027_0.jpg?itok=UHpDQ7wx"
   },
   {
     nom: "Montgenèvre",
