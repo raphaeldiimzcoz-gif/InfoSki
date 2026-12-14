@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stations de ski des Alpes - Météo et enneigement | InfoSki</title>
-  <meta name="description" content="Consultez les informations des stations de ski des Alpes : météo, enneigement, pistes ouvertes, remontées mécaniques, webcams et plans des pistes.">
+<title>Station de ski des Alpes | InfoSki</title>
+<meta name="description" content="Consultez la météo, l'enneigement, les pistes ouvertes et les webcams de votre station de ski sur InfoSki."> 
   <link rel="stylesheet" href="style.css">
   <style>
     .presentation-station {
@@ -66,13 +66,35 @@
   );
 </script>
   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0CNM5YVM4N"></script>
+  <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
   gtag('config', 'G-0CNM5YVM4N');
+</script>
+  <script>
+  const parametres = new URLSearchParams(window.location.search);
+  const nomStation = parametres.get("nom") || "Station de ski";
+  const departement = parametres.get("departement") || "Alpes";
+
+  document.title = `${nomStation} : météo, enneigement et webcams | InfoSki`;
+
+  const descriptionSEO =
+    `Consultez l'enneigement, la météo, les pistes ouvertes et les webcams de ${nomStation}, dans les ${departement}, avec InfoSki.`;
+
+  document.querySelector('meta[name="description"]')
+    .setAttribute("content", descriptionSEO);
+
+  const canonique = document.createElement("link");
+  canonique.rel = "canonical";
+  canonique.href = window.location.origin +
+    window.location.pathname +
+    "?nom=" + encodeURIComponent(nomStation) +
+    "&departement=" + encodeURIComponent(departement);
+
+  document.head.appendChild(canonique);
 </script>
 </head>
 
