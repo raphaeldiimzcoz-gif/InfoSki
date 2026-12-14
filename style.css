@@ -274,3 +274,36 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+/* CARTES DES STATIONS AVEC PHOTOS */
+.station {
+  padding: 0;
+  overflow: hidden;
+}
+
+.station-photo {
+  height: 175px;
+  background:
+    linear-gradient(135deg, #145b91, #8bd8ff);
+}
+
+.station-contenu {
+  padding: 23px;
+}
+
+.station-departement {
+  color: #42a9e8;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.station-contenu a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #145b91;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.station-contenu a:hover {
+  color: #42b7f5;
+}
