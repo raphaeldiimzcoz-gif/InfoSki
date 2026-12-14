@@ -669,6 +669,19 @@
     Voir toutes les webcams officielles
   </a>
 </article>
+  <article class="station" id="plan-villard" hidden>
+  <h3>🗺️ Plan des pistes de Villard-de-Lans</h3>
+
+  <p>
+    Consultez le plan des pistes et les différents secteurs
+    du domaine skiable de Villard-de-Lans.
+  </p>
+
+  <a href="https://www.villarddelans-correnconenvercors.com/live/plan-des-pistes/"
+     target="_blank" rel="noopener">
+    Voir le plan des pistes
+  </a>
+</article>
   
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -717,6 +730,7 @@ document.getElementById("plan-lanorma").hidden = !estLaNorma;
   const estVillard = nomNormalise === "villard-de-lans";
 document.getElementById("ouvertures-villard").hidden = !estVillard;
 document.getElementById("webcams-villard").hidden = !estVillard;
+document.getElementById("plan-villard").hidden = !estVillard;
 
   const estAussois = nomNormalise === "aussois";
 document.getElementById("ouvertures-aussois").hidden = !estAussois;
