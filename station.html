@@ -1201,7 +1201,59 @@
     Consulter le plan des pistes
   </a>
 </article>
-  
+  <article class="station" id="enneigement-samoens" hidden>
+  <h3>❄️ Enneigement de Samoëns</h3>
+
+  <p>
+    Consultez les hauteurs de neige et les conditions
+    d'enneigement du domaine skiable.
+  </p>
+
+  <a href="https://www.samoens.com/"
+     target="_blank" rel="noopener">
+    Voir les informations sur la neige
+  </a>
+</article>
+  <article class="station" id="ouvertures-samoens" hidden>
+  <h3>🎿 Pistes et remontées mécaniques de Samoëns</h3>
+
+  <p>
+    Consultez les pistes ouvertes et fermées ainsi que
+    l'état des remontées mécaniques du domaine du Grand Massif.
+  </p>
+
+  <a href="https://www.samoens.com/"
+     target="_blank" rel="noopener">
+    Voir les informations sur les ouvertures
+  </a>
+</article>
+  <article class="station" id="webcams-samoens" hidden>
+  <h3>📷 Webcams de Samoëns</h3>
+
+  <p>
+    Découvrez les panoramas en direct depuis Samoëns 1600,
+    la Tête des Saix et les autres secteurs.
+  </p>
+
+  <a href="https://www.samoens.com/pratique/webcams/"
+     target="_blank" rel="noopener">
+    Voir les webcams en direct
+  </a>
+</article>
+  <article class="station" id="plan-samoens" hidden>
+  <h3>🗺️ Plan des pistes de Samoëns</h3>
+
+  <p>
+    Retrouvez le plan des pistes et des remontées mécaniques
+    du domaine skiable du Grand Massif.
+  </p>
+
+  <a href="https://www.samoens.com/brochure/plan-des-pistes-de-ski-alpin-grand-massif-domaines-skiables/"
+     target="_blank" rel="noopener">
+    Consulter le plan des pistes
+  </a>
+</article>
+
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
   </p>
@@ -1240,6 +1292,12 @@ document.getElementById("plan-tignes").hidden = !estTignes;
 document.getElementById("ouvertures-valloire").hidden = !estValloire;
 document.getElementById("webcams-valloire").hidden = !estValloire;
 document.getElementById("plan-valloire").hidden = !estValloire;
+
+  const estSamoens = nomNormalise === "samoëns";
+document.getElementById("enneigement-samoens").hidden = !estSamoens;
+document.getElementById("ouvertures-samoens").hidden = !estSamoens;
+document.getElementById("webcams-samoens").hidden = !estSamoens;
+document.getElementById("plan-samoens").hidden = !estSamoens;
 
   const estFlaine = nomNormalise === "flaine";
 document.getElementById("enneigement-flaine").hidden = !estFlaine;
