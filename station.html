@@ -889,6 +889,58 @@
     Voir le plan des pistes
   </a>
 </article>
+  <article class="station" id="enneigement-avoriaz" hidden>
+  <h3>❄️ Enneigement d'Avoriaz</h3>
+
+  <p>
+    Consultez les hauteurs de neige et les conditions
+    d'enneigement du domaine skiable d'Avoriaz.
+  </p>
+
+  <a href="https://www.avoriaz.com/bulletin-meteo-et-enneigement/"
+     target="_blank" rel="noopener">
+    Voir les informations neige en direct
+  </a>
+</article>
+  <article class="station" id="ouvertures-avoriaz" hidden>
+  <h3>🎿 Pistes et remontées mécaniques d'Avoriaz</h3>
+
+  <p>
+    Consultez les pistes ouvertes et fermées ainsi que
+    l'état des remontées mécaniques.
+  </p>
+
+  <a href="https://www.avoriaz.com/bulletin-meteo-et-enneigement/"
+     target="_blank" rel="noopener">
+    Voir les ouvertures en direct
+  </a>
+</article>
+  <article class="station" id="webcams-avoriaz" hidden>
+  <h3>📷 Webcams d'Avoriaz</h3>
+
+  <p>
+    Consultez les images en direct de la station,
+    des pistes et des montagnes environnantes.
+  </p>
+
+  <a href="https://www.avoriaz.com/bulletin-meteo-et-enneigement/"
+     target="_blank" rel="noopener">
+    Voir les webcams en direct
+  </a>
+</article>
+  <article class="station" id="plan-avoriaz" hidden>
+  <h3>🗺️ Plan des pistes d'Avoriaz</h3>
+
+  <p>
+    Consultez le plan des pistes et des remontées mécaniques
+    du domaine skiable d'Avoriaz.
+  </p>
+
+  <a href="https://www.avoriaz.com/"
+     target="_blank" rel="noopener">
+    Voir le plan des pistes
+  </a>
+</article>
   
   <p style="margin-top:30px">
     <a href="index.html">← Retour aux stations</a>
@@ -928,6 +980,12 @@ document.getElementById("plan-tignes").hidden = !estTignes;
 document.getElementById("ouvertures-valloire").hidden = !estValloire;
 document.getElementById("webcams-valloire").hidden = !estValloire;
 document.getElementById("plan-valloire").hidden = !estValloire;
+
+  const estAvoriaz = nomNormalise === "avoriaz";
+document.getElementById("enneigement-avoriaz").hidden = !estAvoriaz;
+document.getElementById("ouvertures-avoriaz").hidden = !estAvoriaz;
+document.getElementById("webcams-avoriaz").hidden = !estAvoriaz;
+document.getElementById("plan-avoriaz").hidden = !estAvoriaz;
   
 const estMegeve = nomNormalise === "megève";
 document.getElementById("enneigement-megeve").hidden = !estMegeve;
