@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -7,6 +6,53 @@
   <title>Stations de ski des Alpes - Météo et enneigement | InfoSki</title>
   <meta name="description" content="Consultez les informations des stations de ski des Alpes : météo, enneigement, pistes ouvertes, remontées mécaniques, webcams et plans des pistes.">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .presentation-station {
+      margin: 24px 0;
+      padding: 24px;
+      border-radius: 16px;
+      background: #ffffff;
+      box-shadow: 0 4px 18px rgba(7, 26, 51, 0.08);
+    }
+    .presentation-station h2 {
+      margin: 0 0 14px;
+      color: #0b3156;
+    }
+    .presentation-station h3 {
+      margin: 0 0 8px;
+      color: #145b91;
+    }
+    .presentation-station p {
+      line-height: 1.65;
+    }
+    .presentation-details {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .presentation-details > div,
+    .presentation-atout {
+      padding: 16px;
+      border-radius: 12px;
+      background: #f3f7fb;
+    }
+    .presentation-atout {
+      margin-top: 16px;
+    }
+    .presentation-atout p {
+      margin: 8px 0 0;
+    }
+    @media (max-width: 650px) {
+      .presentation-details {
+        grid-template-columns: 1fr;
+      }
+      .presentation-station {
+        padding: 18px;
+      }
+    }
+  </style>
+
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
@@ -29,7 +75,7 @@
   gtag('config', 'G-0CNM5YVM4N');
 </script>
 </head>
- 
+
 <body>
 
 <header>
@@ -41,6 +87,25 @@
   <h1 id="nom-station">Station</h1>
   <p id="departement"></p>
   <div id="photo-station" class="photo-station"></div>
+  <section class="station presentation-station" id="presentation-station">
+    <h2>🏔️ Découvrir la station</h2>
+    <p id="presentation-description"></p>
+    <div class="presentation-details">
+      <div>
+        <h3>🌄 Ambiance</h3>
+        <p id="presentation-ambiance"></p>
+      </div>
+      <div>
+        <h3>🎿 Pour qui ?</h3>
+        <p id="presentation-profil"></p>
+      </div>
+    </div>
+    <div class="presentation-atout">
+      <strong>⭐ À retenir</strong>
+      <p id="presentation-atout"></p>
+    </div>
+  </section>
+
 
   <div class="station-follow">
   <button id="follow-button" type="button">
@@ -137,7 +202,7 @@
     </a>
   </p>
 </article>
-    
+
 <article class="station" id="ouvertures-7laux" hidden>
   <h3>🎿 Pistes et remontées mécaniques des 7 Laux</h3>
   <p>
@@ -172,7 +237,7 @@
   </p>
 </article>
 
-    
+
     <article class="station" id="enneigement-chamrousse" hidden>
       <h3>❄️ Enneigement de Chamrousse</h3>
       <p>Consultez le bulletin neige officiel.</p>
@@ -192,7 +257,7 @@
         style="border:none;"
         loading="lazy">
       </iframe>
-      <p>
+            <p>
         <a href="https://www.tignes.net/ski/domaine-skiable/ouvertures-temps-reel"
            target="_blank" rel="noopener">
           Ouvrir la page officielle
@@ -286,7 +351,7 @@
     Consulter le bulletin neige
   </a>
 </article>
-    
+
 <article class="station" id="ouvertures-valdisere" hidden>
   <h3>🎿 Pistes et remontées de Val d'Isère</h3>
   <p>
@@ -432,7 +497,7 @@
 </article>
   <article class="station" id="webcams-valthorens" hidden>
   <h3>📷 Webcams de Val Thorens</h3>
-  <p>Consultez les images des différents secteurs de la station.</p>
+    <p>Consultez les images des différents secteurs de la station.</p>
   <a href="https://www.valthorens.com/webcams/"
      target="_blank" rel="noopener">
     Voir toutes les webcams officielles
@@ -692,8 +757,7 @@
      target="_blank" rel="noopener">
     Voir le plan des pistes
   </a>
-</article>
-  <article class="station" id="ouvertures-autrans" hidden>
+    <article class="station" id="ouvertures-autrans" hidden>
   <h3>🎿 Pistes et remontées mécaniques d’Autrans-Méaudre</h3>
   <p>
     Consultez les informations sur les pistes ouvertes et fermées
@@ -750,12 +814,10 @@
 </article>
   <article class="station" id="ouvertures-alpe" hidden>
   <h3>🎿 Pistes et remontées mécaniques de l'Alpe d'Huez</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques.
   </p>
-
   <a href="https://skipass.alpedhuez.com/horaires-remontees-mecaniques/"
      target="_blank" rel="noopener">
     Voir les ouvertures en direct
@@ -763,12 +825,10 @@
 </article>
   <article class="station" id="webcams-alpe" hidden>
   <h3>📷 Webcams de l'Alpe d'Huez</h3>
-
   <p>
     Consultez les images en direct de la station,
     des pistes et des sommets.
   </p>
-
   <a href="https://skipass.alpedhuez.com/webcam-domaine/"
      target="_blank" rel="noopener">
     Voir toutes les webcams
@@ -776,12 +836,10 @@
 </article>
   <article class="station" id="plan-alpe" hidden>
   <h3>🗺️ Plan des pistes de l'Alpe d'Huez</h3>
-
   <p>
     Consultez le plan officiel du domaine skiable
     pour la saison 2026-2027.
   </p>
-
   <a href="https://skipass.alpedhuez.com/wp-content/uploads/2026/11/plan-des-pistes-2026-27.pdf"
      target="_blank" rel="noopener">
     📥 Voir le plan officiel des pistes
@@ -789,12 +847,10 @@
 </article>
   <article class="station" id="enneigement-chamonix" hidden>
   <h3>❄️ Enneigement de Chamonix</h3>
-
   <p>
     Consultez les informations sur l'enneigement
     et les conditions des domaines skiables de Chamonix.
   </p>
-
   <a href="https://www.chamonix.com/infos-live"
      target="_blank" rel="noopener">
     Voir les informations neige en direct
@@ -802,12 +858,10 @@
 </article>
   <article class="station" id="ouvertures-chamonix" hidden>
   <h3>🎿 Pistes et remontées mécaniques de Chamonix</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques.
   </p>
-
   <a href="https://www.chamonix.com/infos-live"
      target="_blank" rel="noopener">
     Voir les ouvertures en direct
@@ -815,12 +869,10 @@
 </article>
   <article class="station" id="webcams-chamonix" hidden>
   <h3>📷 Webcams de Chamonix</h3>
-
   <p>
     Consultez les images en direct des pistes,
     des montagnes et des différents secteurs de Chamonix.
   </p>
-
   <a href="https://www.chamonix.com/infos-live"
      target="_blank" rel="noopener">
     Voir les webcams en direct
@@ -828,12 +880,10 @@
 </article>
   <article class="station" id="plan-chamonix" hidden>
   <h3>🗺️ Plan des pistes de Chamonix</h3>
-
   <p>
     Consultez le plan des pistes et des remontées mécaniques
     des différents domaines de Chamonix.
   </p>
-
   <a href="https://www.chamonix.com/infos-live"
      target="_blank" rel="noopener">
     Voir le plan des pistes
@@ -841,12 +891,10 @@
 </article>
   <article class="station" id="enneigement-megeve" hidden>
   <h3>❄️ Enneigement de Megève</h3>
-
   <p>
     Consultez les informations sur l'enneigement
     et les conditions du domaine skiable de Megève.
   </p>
-
   <a href="https://forfait.megeve.com/hiver/bulletin-meteo-2/"
      target="_blank" rel="noopener">
     Voir les informations neige en direct
@@ -854,12 +902,10 @@
 </article>
   <article class="station" id="ouvertures-megeve" hidden>
   <h3>🎿 Pistes et remontées mécaniques de Megève</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques.
   </p>
-
   <a href="https://forfait.megeve.com/hiver/bulletin-meteo-2/"
      target="_blank" rel="noopener">
     Voir les ouvertures en direct
@@ -867,12 +913,10 @@
 </article>
   <article class="station" id="webcams-megeve" hidden>
   <h3>📷 Webcams de Megève</h3>
-
   <p>
     Consultez les images en direct de la station,
     des pistes et des montagnes environnantes.
   </p>
-
   <a href="https://forfait.megeve.com/hiver/bulletin-meteo-2/"
      target="_blank" rel="noopener">
     Voir les webcams
@@ -880,12 +924,10 @@
 </article>
   <article class="station" id="plan-megeve" hidden>
   <h3>🗺️ Plan des pistes de Megève</h3>
-
   <p>
     Consultez le plan des pistes et des remontées mécaniques
     du domaine skiable de Megève.
   </p>
-
   <a href="https://forfait.megeve.com/"
      target="_blank" rel="noopener">
     Voir le plan des pistes
@@ -893,12 +935,10 @@
 </article>
   <article class="station" id="enneigement-avoriaz" hidden>
   <h3>❄️ Enneigement d'Avoriaz</h3>
-
   <p>
     Consultez les hauteurs de neige et les conditions
     d'enneigement du domaine skiable d'Avoriaz.
   </p>
-
   <a href="https://www.avoriaz.com/bulletin-meteo-et-enneigement/"
      target="_blank" rel="noopener">
     Voir les informations neige en direct
@@ -906,12 +946,10 @@
 </article>
   <article class="station" id="ouvertures-avoriaz" hidden>
   <h3>🎿 Pistes et remontées mécaniques d'Avoriaz</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques.
   </p>
-
   <a href="https://www.avoriaz.com/bulletin-meteo-et-enneigement/"
      target="_blank" rel="noopener">
     Voir les ouvertures en direct
@@ -919,12 +957,10 @@
 </article>
   <article class="station" id="webcams-avoriaz" hidden>
   <h3>📷 Webcams d'Avoriaz</h3>
-
   <p>
     Consultez les images en direct de la station,
     des pistes et des montagnes environnantes.
   </p>
-
   <a href="https://www.avoriaz.com/bulletin-meteo-et-enneigement/"
      target="_blank" rel="noopener">
     Voir les webcams en direct
@@ -932,12 +968,10 @@
 </article>
   <article class="station" id="plan-avoriaz" hidden>
   <h3>🗺️ Plan des pistes d'Avoriaz</h3>
-
   <p>
     Consultez le plan des pistes et des remontées mécaniques
     du domaine skiable d'Avoriaz.
   </p>
-
   <a href="https://www.avoriaz.com/"
      target="_blank" rel="noopener">
     Voir le plan des pistes
@@ -945,12 +979,10 @@
 </article>
   <article class="station" id="enneigement-morzine" hidden>
   <h3>❄️ Enneigement de Morzine</h3>
-
   <p>
     Consultez les hauteurs de neige et les conditions
     d'enneigement du domaine skiable de Morzine-Les Gets.
   </p>
-
   <a href="https://www.morzine-avoriaz.com/info-neige/domaine-morzine-les-gets/"
      target="_blank" rel="noopener">
     Voir les informations neige en direct
@@ -958,12 +990,10 @@
 </article>
   <article class="station" id="ouvertures-morzine" hidden>
   <h3>🎿 Pistes et remontées mécaniques de Morzine</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques.
   </p>
-
   <a href="https://www.morzine-avoriaz.com/info-neige/domaine-morzine-les-gets/"
      target="_blank" rel="noopener">
     Voir les ouvertures en direct
@@ -971,12 +1001,10 @@
 </article>
   <article class="station" id="webcams-morzine" hidden>
   <h3>📷 Webcams de Morzine</h3>
-
   <p>
     Consultez les images en direct de la station,
     des pistes et des montagnes environnantes.
   </p>
-
   <a href="https://www.morzine-avoriaz.com/"
      target="_blank" rel="noopener">
     Voir les webcams en direct
@@ -984,12 +1012,10 @@
 </article>
   <article class="station" id="plan-morzine" hidden>
   <h3>🗺️ Plan des pistes de Morzine</h3>
-
   <p>
     Consultez le plan des pistes et des remontées mécaniques
     du domaine skiable de Morzine-Les Gets.
   </p>
-
   <a href="https://www.morzine-avoriaz.com/"
      target="_blank" rel="noopener">
     Voir le plan des pistes
@@ -997,12 +1023,10 @@
 </article>
   <article class="station" id="enneigement-les-gets" hidden>
   <h3>❄️ Enneigement des Gets</h3>
-
   <p>
     Consultez les informations sur l'enneigement
     et les conditions du domaine skiable des Gets.
   </p>
-
   <a href="https://www.lesgets.com/ski/domaine-skiable-les-gets/"
      target="_blank" rel="noopener">
     Voir les informations du domaine skiable
@@ -1010,51 +1034,43 @@
 </article>
   <article class="station" id="ouvertures-les-gets" hidden>
   <h3>🎿 Pistes et remontées mécaniques des Gets</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques.
   </p>
-
   <a href="https://www.lesgets.com/ski/domaine-skiable-les-gets/"
      target="_blank" rel="noopener">
-    Voir les ouvertures en direct
+    Voir les ouvertures officielles
   </a>
 </article>
   <article class="station" id="webcams-les-gets" hidden>
   <h3>📷 Webcams des Gets</h3>
-
   <p>
-    Consultez les images en direct de la station,
-    des pistes et des montagnes environnantes.
+    Consultez les images en direct du village,
+    des pistes et des sommets.
   </p>
-
-  <a href="https://www.lesgets.com/webcams/"
+  <a href="https://www.lesgets.com/"
      target="_blank" rel="noopener">
-    Voir les webcams en direct
+    Voir les webcams
   </a>
 </article>
   <article class="station" id="plan-les-gets" hidden>
   <h3>🗺️ Plan des pistes des Gets</h3>
-
   <p>
-    Consultez le plan des pistes et des remontées mécaniques
-    du domaine skiable des Gets.
+    Consultez le plan des pistes et les remontées mécaniques
+    du domaine des Gets.
   </p>
-
-  <a href="https://www.lesgets.com/ski/plan-des-pistes/"
+  <a href="https://www.lesgets.com/"
      target="_blank" rel="noopener">
     Voir le plan des pistes
   </a>
 </article>
   <article class="station" id="enneigement-clusaz" hidden>
   <h3>❄️ Enneigement de La Clusaz</h3>
-
   <p>
     Consultez les hauteurs de neige et les conditions
     d'enneigement du domaine skiable de La Clusaz.
   </p>
-
   <a href="https://www.laclusaz.com/"
      target="_blank" rel="noopener">
     Voir les informations neige en direct
@@ -1062,12 +1078,10 @@
 </article>
   <article class="station" id="ouvertures-clusaz" hidden>
   <h3>🎿 Pistes et remontées mécaniques de La Clusaz</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques.
   </p>
-
   <a href="https://www.laclusaz.com/"
      target="_blank" rel="noopener">
     Voir les ouvertures en direct
@@ -1075,12 +1089,10 @@
 </article>
   <article class="station" id="webcams-clusaz" hidden>
   <h3>📷 Webcams de La Clusaz</h3>
-
   <p>
     Consultez les images en direct de la station,
     des pistes et des montagnes environnantes.
   </p>
-
   <a href="https://www.laclusaz.com/"
      target="_blank" rel="noopener">
     Voir les webcams en direct
@@ -1088,12 +1100,10 @@
 </article>
   <article class="station" id="plan-clusaz" hidden>
   <h3>🗺️ Plan des pistes de La Clusaz</h3>
-
   <p>
     Consultez le plan des pistes et des remontées mécaniques
     du domaine skiable de La Clusaz.
   </p>
-
   <a href="https://www.laclusaz.com/"
      target="_blank" rel="noopener">
     Voir le plan des pistes
@@ -1101,12 +1111,10 @@
 </article>
   <article class="station" id="enneigement-grand-bornand" hidden>
   <h3>❄️ Enneigement du Grand-Bornand</h3>
-
   <p>
     Consultez les hauteurs de neige et les conditions
     d'enneigement du domaine skiable.
   </p>
-
   <a href="https://www.legrandbornand.com/meteo-neige/"
      target="_blank" rel="noopener">
     Voir les informations neige en direct
@@ -1114,12 +1122,10 @@
 </article>
   <article class="station" id="ouvertures-grand-bornand" hidden>
   <h3>🎿 Pistes et remontées mécaniques du Grand-Bornand</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques.
   </p>
-
   <a href="https://www.legrandbornand.com/ouvertures-des-pistes-et-remontees-mecaniques/"
      target="_blank" rel="noopener">
     Voir les ouvertures en direct
@@ -1127,12 +1133,10 @@
 </article>
   <article class="station" id="webcams-grand-bornand" hidden>
   <h3>📷 Webcams du Grand-Bornand</h3>
-
   <p>
     Découvrez les conditions météo et les panoramas
     en direct depuis les différents secteurs de la station.
   </p>
-
   <a href="https://www.legrandbornand.com/webcams/"
      target="_blank" rel="noopener">
     Voir les webcams en direct
@@ -1140,12 +1144,10 @@
 </article>
   <article class="station" id="plan-grand-bornand" hidden>
   <h3>🗺️ Plan des pistes du Grand-Bornand</h3>
-
   <p>
     Retrouvez le plan interactif du domaine skiable
     et les différents secteurs de la station.
   </p>
-
   <a href="https://www.legrandbornand.com/quoi-faire/sports-loisirs-bien-etre/sports-dhiver/ski-alpin/"
      target="_blank" rel="noopener">
     Consulter le plan des pistes
@@ -1153,12 +1155,10 @@
 </article>
   <article class="station" id="enneigement-flaine" hidden>
   <h3>❄️ Enneigement de Flaine</h3>
-
   <p>
     Consultez les hauteurs de neige et les conditions
     d'enneigement à différentes altitudes.
   </p>
-
   <a href="https://www.flaine.com/je-suis-sur-place/"
      target="_blank" rel="noopener">
     Voir l'enneigement en direct
@@ -1166,12 +1166,10 @@
 </article>
   <article class="station" id="ouvertures-flaine" hidden>
   <h3>🎿 Pistes et remontées mécaniques de Flaine</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques.
   </p>
-
   <a href="https://www.flaine.com/je-suis-sur-place/"
      target="_blank" rel="noopener">
     Voir les ouvertures en direct
@@ -1179,12 +1177,10 @@
 </article>
   <article class="station" id="webcams-flaine" hidden>
   <h3>📷 Webcams de Flaine</h3>
-
   <p>
     Découvrez les conditions météo et les panoramas
     en direct depuis les différents secteurs de Flaine.
   </p>
-
   <a href="https://www.flaine.com/je-suis-sur-place/"
      target="_blank" rel="noopener">
     Voir les webcams en direct
@@ -1192,25 +1188,18 @@
 </article>
   <article class="station" id="plan-flaine" hidden>
   <h3>🗺️ Plan des pistes de Flaine</h3>
-
-  <p>
-    Retrouvez le plan des pistes et des remontées mécaniques
-    du domaine skiable de Flaine et du Grand Massif.
-  </p>
-
-  <a href="https://www.flaine.com/plan-des-pistes/"
+  <p>Consultez le plan officiel du domaine skiable.</p>
+  <a href="https://www.flaine.com/je-suis-sur-place/"
      target="_blank" rel="noopener">
-    Consulter le plan des pistes
+    Voir le plan des pistes
   </a>
 </article>
   <article class="station" id="enneigement-samoens" hidden>
   <h3>❄️ Enneigement de Samoëns</h3>
-
   <p>
     Consultez les hauteurs de neige et les conditions
     d'enneigement du domaine skiable.
   </p>
-
   <a href="https://www.samoens.com/"
      target="_blank" rel="noopener">
     Voir les informations sur la neige
@@ -1218,12 +1207,10 @@
 </article>
   <article class="station" id="ouvertures-samoens" hidden>
   <h3>🎿 Pistes et remontées mécaniques de Samoëns</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques du domaine du Grand Massif.
   </p>
-
   <a href="https://www.samoens.com/"
      target="_blank" rel="noopener">
     Voir les informations sur les ouvertures
@@ -1231,12 +1218,10 @@
 </article>
   <article class="station" id="webcams-samoens" hidden>
   <h3>📷 Webcams de Samoëns</h3>
-
   <p>
     Découvrez les panoramas en direct depuis Samoëns 1600,
     la Tête des Saix et les autres secteurs.
   </p>
-
   <a href="https://www.samoens.com/pratique/webcams/"
      target="_blank" rel="noopener">
     Voir les webcams en direct
@@ -1244,12 +1229,10 @@
 </article>
   <article class="station" id="plan-samoens" hidden>
   <h3>🗺️ Plan des pistes de Samoëns</h3>
-
   <p>
     Retrouvez le plan des pistes et des remontées mécaniques
     du domaine skiable du Grand Massif.
   </p>
-
   <a href="https://www.samoens.com/brochure/plan-des-pistes-de-ski-alpin-grand-massif-domaines-skiables/"
      target="_blank" rel="noopener">
     Consulter le plan des pistes
@@ -1257,12 +1240,10 @@
 </article>
   <article class="station" id="enneigement-serre-chevalier" hidden>
   <h3>❄️ Enneigement de Serre Chevalier</h3>
-
   <p>
     Consultez les hauteurs de neige et les conditions
     météo du domaine skiable.
   </p>
-
   <a href="https://www.serre-chevalier.com/fr/meteo"
      target="_blank" rel="noopener">
     Voir la météo et l'enneigement en direct
@@ -1270,12 +1251,10 @@
 </article>
   <article class="station" id="ouvertures-serre-chevalier" hidden>
   <h3>🎿 Pistes et remontées mécaniques de Serre Chevalier</h3>
-
   <p>
     Consultez les pistes ouvertes et fermées ainsi que
     l'état des remontées mécaniques en temps réel.
   </p>
-
   <a href="https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
      target="_blank" rel="noopener">
     Voir les ouvertures en direct
@@ -1283,12 +1262,10 @@
 </article>
   <article class="station" id="webcams-serre-chevalier" hidden>
   <h3>📷 Webcams de Serre Chevalier</h3>
-
   <p>
     Découvrez les panoramas et les conditions météo
     en direct depuis les différents secteurs du domaine.
   </p>
-
   <a href="https://www.serre-chevalier.com/fr/live/webcam-live-serre-chevalier-vallee-briancon"
      target="_blank" rel="noopener">
     Voir les webcams en direct
@@ -1296,12 +1273,10 @@
 </article>
   <article class="station" id="plan-serre-chevalier" hidden>
   <h3>🗺️ Plan des pistes de Serre Chevalier</h3>
-
   <p>
     Retrouvez le plan interactif du domaine skiable
     et les différents secteurs de Serre Chevalier.
   </p>
-
   <a href="https://www.serre-chevalier.com/fr/domaine-skiable/plan-pistes-interactif"
      target="_blank" rel="noopener">
     Consulter le plan des pistes
@@ -1376,264 +1351,447 @@
 
   const nomNormalise = nom.trim().toLowerCase();
 
- const photosStations = {
-  "les 2 alpes": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=85",
-  "alpe d'huez": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=85",
-  "chamrousse": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1600&q=85",
-  "les 7 laux": "https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1600&q=85",
-  "villard-de-lans": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=85",
-  "autrans-méaudre": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=85"
-};
+  const presentationsStations = {
+      "les 2 alpes": {
+    "description": "En Isère, au cœur du massif des Écrins, Les 2 Alpes est une grande station d’altitude connue pour son vaste domaine et ses paysages de haute montagne. Le village-station s’étire le long de la vallée et donne accès à des secteurs variés.",
+    "ambiance": "Ambiance dynamique et sportive, avec une vie de station animée. On y trouve aussi des activités pour les familles et les vacanciers qui souhaitent varier les plaisirs.",
+    "profil": "Débutants, familles, skieurs intermédiaires et confirmés. Les secteurs et les longues descentes permettent de construire des journées adaptées à plusieurs niveaux.",
+    "atout": "Un domaine réputé pour son altitude, ses panoramas sur les Écrins et ses possibilités de ski sur de longues pistes."
+  },
+  "alpe d'huez": {
+    "description": "Située en Oisans, dans le massif des Grandes Rousses, l’Alpe d’Huez est une station ensoleillée qui domine une large vallée. Son domaine propose des pistes variées et de grands itinéraires en montagne.",
+    "ambiance": "Ambiance vivante et conviviale, avec un centre de station animé et de nombreuses activités après le ski. Elle accueille aussi bien des familles que des groupes de sportifs.",
+    "profil": "Tous niveaux, des débutants aux skieurs expérimentés. Les secteurs faciles côtoient des itinéraires plus exigeants.",
+    "atout": "Son exposition souvent ensoleillée, ses panoramas et ses longues descentes en font une station emblématique de l’Oisans."
+  },
+  "chamrousse": {
+    "description": "À proximité de Grenoble, Chamrousse se trouve dans le massif de Belledonne. La station est répartie en plusieurs secteurs et offre des vues dégagées sur les montagnes et la vallée grenobloise.",
+    "ambiance": "Ambiance montagnarde et accessible, appréciée pour les sorties à la journée comme pour les séjours. L’atmosphère reste familiale tout en proposant des secteurs sportifs.",
+    "profil": "Débutants, familles et skieurs réguliers. Les différents secteurs permettent de choisir des pistes selon son niveau.",
+    "atout": "Sa proximité avec Grenoble et ses panoramas sur les Alpes en font une destination pratique pour profiter de la montagne."
+  },
+  "les 7 laux": {
+    "description": "Le domaine des 7 Laux s’étend sur Belledonne, entre les secteurs de Prapoutel, Pipay et Le Pleynet. Il propose des paysages de montagne variés et des pistes réparties sur plusieurs versants.",
+    "ambiance": "Ambiance sportive et décontractée, avec une fréquentation importante de skieurs locaux et de groupes d’amis. Les familles y trouvent également des secteurs adaptés.",
+    "profil": "Skieurs débutants à confirmés, selon les secteurs choisis. Les skieurs réguliers apprécient particulièrement la diversité du domaine.",
+    "atout": "Ses trois portes d’entrée et son cadre naturel au cœur de Belledonne."
+  },
+  "villard-de-lans": {
+    "description": "Dans le massif du Vercors, Villard-de-Lans est une station-village liée au domaine de Villard-Corrençon. Elle associe un village vivant, des forêts et de grands espaces de moyenne montagne.",
+    "ambiance": "Ambiance familiale et authentique, avec une vie de village présente toute l’année. La destination convient aux séjours tranquilles comme aux journées de ski.",
+    "profil": "Familles, débutants et skieurs intermédiaires, avec des possibilités pour les plus expérimentés selon les pistes ouvertes.",
+    "atout": "Le charme du village, les paysages du Vercors et la possibilité de pratiquer plusieurs activités nordiques et alpines."
+  },
+  "autrans-méaudre": {
+    "description": "Autrans-Méaudre se situe dans le Vercors, sur un plateau entouré de forêts et de reliefs doux. La destination est particulièrement connue pour ses activités nordiques et ses paysages de moyenne montagne.",
+    "ambiance": "Ambiance calme, nature et familiale. C’est une destination appréciée pour les séjours paisibles et les activités de plein air.",
+    "profil": "Familles, débutants et personnes recherchant une pratique douce de la montagne. Les activités nordiques occupent une place importante.",
+    "atout": "Son environnement naturel, ses itinéraires nordiques et son atmosphère de village."
+  },
+  "tignes": {
+    "description": "En Haute-Tarentaise, Tignes est une station d’altitude reliée au domaine de Tignes–Val d’Isère. Ses différents villages donnent accès à un vaste terrain de ski en haute montagne.",
+    "ambiance": "Ambiance sportive et internationale, avec une forte culture du ski et une vie après-ski animée dans certains secteurs.",
+    "profil": "Skieurs de tous niveaux, avec de nombreux itinéraires pour les pratiquants réguliers et confirmés. Des zones sont aussi prévues pour apprendre.",
+    "atout": "Son altitude, son grand domaine relié à Val d’Isère et son environnement de haute montagne."
+  },
+  "val d'isère": {
+    "description": "Val d’Isère est un village de Haute-Tarentaise, au pied de sommets élevés. Avec Tignes, elle forme un grand domaine skiable réputé pour la diversité de ses pistes.",
+    "ambiance": "Ambiance alpine chic et sportive. Le village conserve une architecture traditionnelle et propose une vie animée, notamment en fin de journée.",
+    "profil": "Skieurs intermédiaires et confirmés, mais aussi débutants grâce aux espaces d’apprentissage. Les secteurs les plus techniques attirent les skieurs expérimentés.",
+    "atout": "Son village de caractère, son domaine relié à Tignes et ses itinéraires de haute montagne."
+  },
+  "les arcs": {
+    "description": "Les Arcs regroupent plusieurs sites d’altitude au-dessus de la vallée de la Tarentaise : Arc 1600, Arc 1800, Arc 1950 et Arc 2000. Le domaine fait partie de Paradiski avec La Plagne.",
+    "ambiance": "Ambiance variée selon les secteurs : familiale dans certains quartiers, plus animée dans d’autres. La station attire aussi des groupes de sportifs.",
+    "profil": "Tous niveaux, des débutants aux skieurs confirmés. Les différents secteurs et liaisons offrent de nombreuses possibilités.",
+    "atout": "Les villages d’altitude, les panoramas sur le massif du Mont-Blanc et la liaison avec La Plagne."
+  },
+  "la plagne": {
+    "description": "La Plagne rassemble plusieurs villages et sites d’altitude en Tarentaise. Avec Les Arcs, elle compose le domaine Paradiski, qui offre de nombreux itinéraires dans des paysages variés.",
+    "ambiance": "Ambiance familiale et conviviale, avec des villages aux caractères différents. Certains secteurs sont calmes, d’autres plus animés.",
+    "profil": "Familles, débutants, skieurs intermédiaires et confirmés. La diversité des secteurs permet à chacun de trouver des pistes adaptées.",
+    "atout": "Ses nombreux villages, son grand domaine relié aux Arcs et la variété de ses paysages."
+  },
+  "val thorens": {
+    "description": "Val Thorens se situe dans la vallée des Belleville, en haute altitude. La station fait partie des 3 Vallées et bénéficie d’un environnement de haute montagne.",
+    "ambiance": "Ambiance internationale, sportive et animée. La station est connue pour son énergie et ses activités après le ski.",
+    "profil": "Skieurs de tous niveaux, avec un terrain particulièrement intéressant pour les skieurs réguliers et confirmés. Des espaces d’apprentissage accueillent les débutants.",
+    "atout": "Son altitude, son enneigement généralement favorable et son accès au domaine des 3 Vallées."
+  },
+  "méribel": {
+    "description": "Au cœur de la vallée des Allues, Méribel est une station composée de plusieurs quartiers intégrés dans un environnement boisé. Elle est reliée au vaste domaine des 3 Vallées.",
+    "ambiance": "Ambiance élégante et chaleureuse, avec une architecture alpine et une atmosphère à la fois familiale et sportive.",
+    "profil": "Tous niveaux. Les pistes de la vallée conviennent à différents profils et les liaisons permettent d’explorer les 3 Vallées.",
+    "atout": "Son architecture traditionnelle, ses forêts et sa position centrale dans les 3 Vallées."
+  },
+  "courchevel": {
+    "description": "Courchevel regroupe plusieurs villages situés à différentes altitudes dans la vallée de Saint-Bon. La station donne accès au domaine des 3 Vallées et à de nombreux secteurs de ski.",
+    "ambiance": "Ambiance variée selon les villages : familiale et villageoise dans certains secteurs, plus haut de gamme et animée dans d’autres.",
+    "profil": "Tous niveaux, avec des zones d’apprentissage et de nombreuses pistes pour les skieurs expérimentés.",
+    "atout": "Ses différents villages, la qualité de ses équipements et sa place au sein des 3 Vallées."
+  },
+  "les menuires": {
+    "description": "Dans la vallée des Belleville, Les Menuires est une station d’altitude reliée à Saint-Martin-de-Belleville et Val Thorens au sein des 3 Vallées.",
+    "ambiance": "Ambiance conviviale et familiale, avec une orientation pratique pour les séjours au ski. Plusieurs quartiers proposent des atmosphères différentes.",
+    "profil": "Familles, débutants et skieurs intermédiaires, tout en offrant un accès à de nombreux itinéraires pour les bons skieurs.",
+    "atout": "Son accès direct aux 3 Vallées et ses secteurs adaptés aux séjours en famille."
+  },
+  "les saisies": {
+    "description": "Les Saisies se trouvent dans le Beaufortain, sur un plateau ouvert offrant de beaux panoramas sur le Mont-Blanc. La station propose du ski alpin et un important domaine nordique.",
+    "ambiance": "Ambiance familiale, douce et conviviale. La station est appréciée pour son cadre naturel et son rythme de vacances.",
+    "profil": "Familles, débutants et skieurs intermédiaires. Les amateurs de ski nordique y trouvent également une destination reconnue.",
+    "atout": "Son panorama sur le Mont-Blanc, son plateau ensoleillé et ses activités nordiques."
+  },
+      "val cenis": {
+    "description": "En Haute-Maurienne, Val Cenis rassemble plusieurs villages au pied du massif de la Vanoise. Le domaine s’étend sur des pentes variées au-dessus de la vallée.",
+    "ambiance": "Ambiance authentique et familiale, avec des villages qui ont conservé leur identité montagnarde. L’atmosphère est généralement paisible.",
+    "profil": "Familles, débutants et skieurs intermédiaires, avec des pistes plus longues pour les skieurs réguliers.",
+    "atout": "Ses villages de montagne, ses paysages de Haute-Maurienne et son domaine adapté à différents niveaux."
+  },
+  "la norma": {
+    "description": "La Norma est une station de Haute-Maurienne organisée autour d’un village piétonnier, au milieu des forêts. Son domaine se trouve dans un environnement montagnard abrité.",
+    "ambiance": "Ambiance calme, pratique et familiale. Le cœur piétonnier facilite les déplacements pendant les vacances.",
+    "profil": "Familles, débutants et skieurs intermédiaires. La station convient bien aux séjours où l’on recherche la simplicité.",
+    "atout": "Son centre piéton, son cadre forestier et son atmosphère conviviale."
+  },
+  "aussois": {
+    "description": "Aussois est un village-station de Haute-Maurienne, situé sur un plateau ensoleillé face aux sommets de la Vanoise. Il associe patrimoine de village et domaine skiable.",
+    "ambiance": "Ambiance authentique, calme et familiale. Le village garde une identité montagnarde et une atmosphère accueillante.",
+    "profil": "Familles, débutants et skieurs intermédiaires, avec des pistes permettant de progresser dans un cadre agréable.",
+    "atout": "Son village traditionnel, son exposition et ses paysages de Vanoise."
+  },
+  "valloire": {
+    "description": "Valloire est un village de montagne situé au pied du col du Galibier. Son domaine skiable est relié à celui de Valmeinier et forme l’ensemble Galibier-Thabor.",
+    "ambiance": "Ambiance de village vivant et familial, avec une identité montagnarde marquée. La station accueille aussi des amateurs de ski sportif.",
+    "profil": "Tous niveaux, avec des secteurs adaptés aux familles et des pistes variées pour les skieurs réguliers.",
+    "atout": "Son village traditionnel, ses panoramas alpins et son domaine partagé avec Valmeinier."
+  },
+  "chamonix": {
+    "description": "Au pied du massif du Mont-Blanc, Chamonix est une ville de montagne entourée de sommets emblématiques. Le ski se pratique sur plusieurs domaines distincts répartis dans la vallée.",
+    "ambiance": "Ambiance internationale, alpine et sportive. La ville vit toute l’année et attire des passionnés de montagne du monde entier.",
+    "profil": "Skieurs de différents niveaux selon le domaine choisi. Certains itinéraires sont particulièrement exigeants et s’adressent à des pratiquants expérimentés.",
+    "atout": "Le panorama du Mont-Blanc, la diversité des domaines et la forte culture de l’alpinisme."
+  },
+  "megève": {
+    "description": "Megève est un village de Haute-Savoie au cœur du pays du Mont-Blanc. Son domaine s’étend sur plusieurs massifs et offre des pistes au milieu des forêts et des alpages.",
+    "ambiance": "Ambiance élégante et traditionnelle, avec un centre de village animé, des rues piétonnes et une atmosphère chaleureuse.",
+    "profil": "Familles, débutants et skieurs intermédiaires, avec des secteurs variés pour les pratiquants plus expérimentés.",
+    "atout": "Son village historique, ses paysages de forêts et ses vues sur le massif du Mont-Blanc."
+  },
+  "avoriaz": {
+    "description": "Avoriaz est une station d’altitude située au-dessus de Morzine, au cœur des Portes du Soleil. Son architecture singulière et son organisation piétonne la distinguent des autres stations.",
+    "ambiance": "Ambiance dynamique et familiale, avec une forte place accordée aux activités de neige. La station est entièrement pensée pour les déplacements à pied ou à ski.",
+    "profil": "Familles, débutants et skieurs intermédiaires à confirmés, grâce à la diversité du domaine des Portes du Soleil.",
+    "atout": "Son architecture, son centre sans circulation automobile et son accès aux Portes du Soleil."
+  },
+  "morzine": {
+    "description": "Morzine est un village savoyard de Haute-Savoie, au cœur des Portes du Soleil. Il permet de rejoindre plusieurs secteurs de ski et conserve une vie de village toute l’année.",
+    "ambiance": "Ambiance conviviale et animée, avec un centre vivant, des commerces et une atmosphère de village alpin.",
+    "profil": "Familles, débutants et skieurs réguliers. Les liaisons avec les autres secteurs conviennent aussi aux skieurs souhaitant parcourir un grand domaine.",
+    "atout": "Son village traditionnel, sa situation au cœur des Portes du Soleil et ses activités toute l’année."
+  },
+  "les gets": {
+    "description": "Les Gets est un village-station de Haute-Savoie situé entre le Chablais et le massif du Mont-Blanc. Il fait partie du domaine des Portes du Soleil.",
+    "ambiance": "Ambiance familiale et authentique, avec un centre de village soigné et une atmosphère conviviale.",
+    "profil": "Familles, débutants et skieurs intermédiaires, avec des liaisons pour explorer les autres secteurs des Portes du Soleil.",
+    "atout": "Son esprit de village, ses pistes entre forêts et alpages et son domaine relié."
+  },
+  "la clusaz": {
+    "description": "La Clusaz est un village-station des Aravis, en Haute-Savoie. Ses différents massifs proposent des secteurs de ski variés dans un décor de sommets calcaires et de chalets.",
+    "ambiance": "Ambiance montagnarde et sportive, tout en restant familiale. Le village possède une vie locale active et une identité forte.",
+    "profil": "Tous niveaux selon les secteurs, des familles et débutants aux skieurs plus expérimentés.",
+    "atout": "Son village vivant, son cadre dans les Aravis et la variété de ses massifs."
+  },
+  "le grand-bornand": {
+    "description": "Le Grand-Bornand est un village des Aravis qui associe le centre traditionnel du Chinaillon et les secteurs d’altitude. Le domaine offre des vues sur les sommets environnants.",
+    "ambiance": "Ambiance familiale et authentique, marquée par le patrimoine savoyard et la vie du village.",
+    "profil": "Familles, débutants et skieurs intermédiaires, avec des pistes variées pour les skieurs réguliers.",
+    "atout": "Son architecture traditionnelle, ses paysages des Aravis et son ambiance de village."
+  },
+  "flaine": {
+    "description": "Flaine est une station d’altitude située dans le Grand Massif, au milieu d’un vaste cirque naturel. Elle est connue pour son architecture moderne et son environnement minéral.",
+    "ambiance": "Ambiance pratique et sportive, avec une station organisée pour accéder facilement aux pistes. L’atmosphère varie selon les périodes de vacances.",
+    "profil": "Skieurs de tous niveaux, avec un grand choix de pistes et des liaisons vers les autres stations du Grand Massif.",
+    "atout": "Son architecture singulière, ses panoramas et sa liaison avec le domaine du Grand Massif."
+  },
+  "samoëns": {
+    "description": "Samoëns est un village historique de la vallée du Giffre, relié au domaine du Grand Massif par la télécabine de Vercland. Le village et les secteurs skiables offrent deux ambiances complémentaires.",
+    "ambiance": "Ambiance authentique et familiale, avec un vrai centre de village et une atmosphère plus paisible que dans certaines stations d’altitude.",
+    "profil": "Familles, débutants et skieurs intermédiaires à confirmés grâce à l’accès au Grand Massif.",
+    "atout": "Son patrimoine, son village traditionnel et son accès à un grand domaine skiable."
+  },
+  "serre chevalier": {
+    "description": "Serre Chevalier s’étend dans la vallée de la Guisane, près de Briançon, et regroupe plusieurs villages et secteurs de ski. Le domaine alterne forêts, alpages et paysages de haute montagne.",
+    "ambiance": "Ambiance ensoleillée, sportive et conviviale, avec des villages aux caractères différents et une vie locale présente toute l’année.",
+    "profil": "Tous niveaux, des familles et débutants aux skieurs confirmés qui souhaitent explorer les différents secteurs.",
+    "atout": "Son grand domaine de vallée, ses paysages variés et son environnement proche de Briançon."
+  },
+  "montgenèvre": {
+    "description": "À la frontière italienne, Montgenèvre est une station de montagne située dans les Hautes-Alpes. Elle fait partie de la Via Lattea, un vaste ensemble skiable transfrontalier.",
+    "ambiance": "Ambiance internationale et familiale, avec une influence franco-italienne et une atmosphère de village alpin.",
+    "profil": "Familles, débutants et skieurs intermédiaires, ainsi que les skieurs réguliers qui souhaitent parcourir un domaine étendu.",
+    "atout": "Sa situation à la frontière italienne, son ensoleillement et son accès à la Via Lattea."
+  }
+    ;
 
-const photoStation = document.getElementById("photo-station");
+  const presentation = presentationsStations[nomNormalise];
 
-if (photosStations[nomNormalise]) {
-  photoStation.style.backgroundImage = `url("${photosStations[nomNormalise]}")`;
-}
+  if (presentation) {
+    document.getElementById("presentation-description").textContent = presentation.description;
+    document.getElementById("presentation-ambiance").textContent = presentation.ambiance;
+    document.getElementById("presentation-profil").textContent = presentation.profil;
+    document.getElementById("presentation-atout").textContent = presentation.atout;
+  }
+
+  const photosStations = {
+    "les 2 alpes": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=85",
+    "alpe d'huez": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=85",
+    "chamrousse": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=1600&q=85",
+    "les 7 laux": "https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1600&q=85",
+    "villard-de-lans": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=85",
+    "autrans-méaudre": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=85"
+  };
+
+  const photoStation = document.getElementById("photo-station");
+
+  if (photosStations[nomNormalise]) {
+    photoStation.style.backgroundImage = `url("${photosStations[nomNormalise]}")`;
+  }
+
   document.getElementById("nom-station").textContent = nom;
   document.getElementById("departement").textContent = departement;
   document.title = nom + " - InfoSki";
 
-  
-
   const estTignes = nomNormalise === "tignes";
   console.log("Nom de la station :", nom);
-console.log("Tignes détecté :", estTignes);
-  
+  console.log("Tignes détecté :", estTignes);
+
   const estChamrousse = nomNormalise === "chamrousse";
 
   // Affichage des rubriques selon la station
   document.getElementById("enneigement-tignes").hidden = !estTignes;
-document.getElementById("ouvertures-tignes").hidden = !estTignes;
-document.getElementById("webcams-tignes").hidden = !estTignes;
-document.getElementById("plan-tignes").hidden = !estTignes;
+  document.getElementById("ouvertures-tignes").hidden = !estTignes;
+  document.getElementById("webcams-tignes").hidden = !estTignes;
+  document.getElementById("plan-tignes").hidden = !estTignes;
 
   const estValloire = nomNormalise === "valloire";
-document.getElementById("ouvertures-valloire").hidden = !estValloire;
-document.getElementById("webcams-valloire").hidden = !estValloire;
-document.getElementById("plan-valloire").hidden = !estValloire;
+  document.getElementById("ouvertures-valloire").hidden = !estValloire;
+  document.getElementById("webcams-valloire").hidden = !estValloire;
+  document.getElementById("plan-valloire").hidden = !estValloire;
 
   const estMontgenevre = nomNormalise === "montgenèvre";
-document.getElementById("enneigement-montgenevre").hidden = !estMontgenevre;
-document.getElementById("ouvertures-montgenevre").hidden = !estMontgenevre;
-document.getElementById("webcams-montgenevre").hidden = !estMontgenevre;
-document.getElementById("plan-montgenevre").hidden = !estMontgenevre;
+  document.getElementById("enneigement-montgenevre").hidden = !estMontgenevre;
+  document.getElementById("ouvertures-montgenevre").hidden = !estMontgenevre;
+  document.getElementById("webcams-montgenevre").hidden = !estMontgenevre;
+  document.getElementById("plan-montgenevre").hidden = !estMontgenevre;
 
   const estSerreChevalier = nomNormalise === "serre chevalier";
-document.getElementById("enneigement-serre-chevalier").hidden = !estSerreChevalier;
-document.getElementById("ouvertures-serre-chevalier").hidden = !estSerreChevalier;
-document.getElementById("webcams-serre-chevalier").hidden = !estSerreChevalier;
-document.getElementById("plan-serre-chevalier").hidden = !estSerreChevalier;
-
-  const estSamoens = nomNormalise === "samoëns";
-document.getElementById("enneigement-samoens").hidden = !estSamoens;
-document.getElementById("ouvertures-samoens").hidden = !estSamoens;
-document.getElementById("webcams-samoens").hidden = !estSamoens;
-document.getElementById("plan-samoens").hidden = !estSamoens;
+  document.getElementById("enneigement-serre-chevalier").hidden = !estSerreChevalier;
+  document.getElementById("ouvertures-serre-chevalier").hidden = !estSerreChevalier;
+  document.getElementById("webcams-serre-chevalier").hidden = !estSerreChevalier;
+  document.getElementById("plan-serre-chevalier").hidden = !estSerreChevalier;
+    const estSamoens = nomNormalise === "samoëns";
+  document.getElementById("enneigement-samoens").hidden = !estSamoens;
+  document.getElementById("ouvertures-samoens").hidden = !estSamoens;
+  document.getElementById("webcams-samoens").hidden = !estSamoens;
+  document.getElementById("plan-samoens").hidden = !estSamoens;
 
   const estFlaine = nomNormalise === "flaine";
-document.getElementById("enneigement-flaine").hidden = !estFlaine;
-document.getElementById("ouvertures-flaine").hidden = !estFlaine;
-document.getElementById("webcams-flaine").hidden = !estFlaine;
-document.getElementById("plan-flaine").hidden = !estFlaine;
+  document.getElementById("enneigement-flaine").hidden = !estFlaine;
+  document.getElementById("ouvertures-flaine").hidden = !estFlaine;
+  document.getElementById("webcams-flaine").hidden = !estFlaine;
+  document.getElementById("plan-flaine").hidden = !estFlaine;
 
   const estGrandBornand = nomNormalise === "le grand-bornand";
-document.getElementById("enneigement-grand-bornand").hidden = !estGrandBornand;
-document.getElementById("ouvertures-grand-bornand").hidden = !estGrandBornand;
-document.getElementById("webcams-grand-bornand").hidden = !estGrandBornand;
-document.getElementById("plan-grand-bornand").hidden = !estGrandBornand;
+  document.getElementById("enneigement-grand-bornand").hidden = !estGrandBornand;
+  document.getElementById("ouvertures-grand-bornand").hidden = !estGrandBornand;
+  document.getElementById("webcams-grand-bornand").hidden = !estGrandBornand;
+  document.getElementById("plan-grand-bornand").hidden = !estGrandBornand;
 
   const estClusaz = nomNormalise === "la clusaz";
-document.getElementById("enneigement-clusaz").hidden = !estClusaz;
-document.getElementById("ouvertures-clusaz").hidden = !estClusaz;
-document.getElementById("webcams-clusaz").hidden = !estClusaz;
-document.getElementById("plan-clusaz").hidden = !estClusaz;
+  document.getElementById("enneigement-clusaz").hidden = !estClusaz;
+  document.getElementById("ouvertures-clusaz").hidden = !estClusaz;
+  document.getElementById("webcams-clusaz").hidden = !estClusaz;
+  document.getElementById("plan-clusaz").hidden = !estClusaz;
 
   const estLesGets = nomNormalise === "les gets";
-document.getElementById("enneigement-les-gets").hidden = !estLesGets;
-document.getElementById("ouvertures-les-gets").hidden = !estLesGets;
-document.getElementById("webcams-les-gets").hidden = !estLesGets;
-document.getElementById("plan-les-gets").hidden = !estLesGets;
+  document.getElementById("enneigement-les-gets").hidden = !estLesGets;
+  document.getElementById("ouvertures-les-gets").hidden = !estLesGets;
+  document.getElementById("webcams-les-gets").hidden = !estLesGets;
+  document.getElementById("plan-les-gets").hidden = !estLesGets;
 
   const estMorzine = nomNormalise === "morzine";
-document.getElementById("enneigement-morzine").hidden = !estMorzine;
-document.getElementById("ouvertures-morzine").hidden = !estMorzine;
-document.getElementById("webcams-morzine").hidden = !estMorzine;
-document.getElementById("plan-morzine").hidden = !estMorzine;
+  document.getElementById("enneigement-morzine").hidden = !estMorzine;
+  document.getElementById("ouvertures-morzine").hidden = !estMorzine;
+  document.getElementById("webcams-morzine").hidden = !estMorzine;
+  document.getElementById("plan-morzine").hidden = !estMorzine;
 
   const estAvoriaz = nomNormalise === "avoriaz";
-document.getElementById("enneigement-avoriaz").hidden = !estAvoriaz;
-document.getElementById("ouvertures-avoriaz").hidden = !estAvoriaz;
-document.getElementById("webcams-avoriaz").hidden = !estAvoriaz;
-document.getElementById("plan-avoriaz").hidden = !estAvoriaz;
-  
-const estMegeve = nomNormalise === "megève";
-document.getElementById("enneigement-megeve").hidden = !estMegeve;
-document.getElementById("ouvertures-megeve").hidden = !estMegeve;
-document.getElementById("webcams-megeve").hidden = !estMegeve;
-document.getElementById("plan-megeve").hidden = !estMegeve;
-  
+  document.getElementById("enneigement-avoriaz").hidden = !estAvoriaz;
+  document.getElementById("ouvertures-avoriaz").hidden = !estAvoriaz;
+  document.getElementById("webcams-avoriaz").hidden = !estAvoriaz;
+  document.getElementById("plan-avoriaz").hidden = !estAvoriaz;
+
+  const estMegeve = nomNormalise === "megève";
+  document.getElementById("enneigement-megeve").hidden = !estMegeve;
+  document.getElementById("ouvertures-megeve").hidden = !estMegeve;
+  document.getElementById("webcams-megeve").hidden = !estMegeve;
+  document.getElementById("plan-megeve").hidden = !estMegeve;
+
   const estChamonix = nomNormalise === "chamonix";
-document.getElementById("enneigement-chamonix").hidden = !estChamonix;
-document.getElementById("ouvertures-chamonix").hidden = !estChamonix;
-document.getElementById("webcams-chamonix").hidden = !estChamonix;
-document.getElementById("plan-chamonix").hidden = !estChamonix;
+  document.getElementById("enneigement-chamonix").hidden = !estChamonix;
+  document.getElementById("ouvertures-chamonix").hidden = !estChamonix;
+  document.getElementById("webcams-chamonix").hidden = !estChamonix;
+  document.getElementById("plan-chamonix").hidden = !estChamonix;
 
   const estAlpe = nomNormalise === "alpe d'huez";
-document.getElementById("enneigement-alpe").hidden = !estAlpe;
-document.getElementById("ouvertures-alpe").hidden = !estAlpe;
-document.getElementById("webcams-alpe").hidden = !estAlpe;
-document.getElementById("plan-alpe").hidden = !estAlpe;
+  document.getElementById("enneigement-alpe").hidden = !estAlpe;
+  document.getElementById("ouvertures-alpe").hidden = !estAlpe;
+  document.getElementById("webcams-alpe").hidden = !estAlpe;
+  document.getElementById("plan-alpe").hidden = !estAlpe;
 
   const estAutrans = nomNormalise === "autrans-méaudre";
-document.getElementById("ouvertures-autrans").hidden = !estAutrans;
-document.getElementById("webcams-autrans").hidden = !estAutrans;
-document.getElementById("plan-autrans").hidden = !estAutrans;
+  document.getElementById("ouvertures-autrans").hidden = !estAutrans;
+  document.getElementById("webcams-autrans").hidden = !estAutrans;
+  document.getElementById("plan-autrans").hidden = !estAutrans;
 
   const estLaNorma = nomNormalise === "la norma";
-document.getElementById("ouvertures-lanorma").hidden = !estLaNorma;
-document.getElementById("webcams-lanorma").hidden = !estLaNorma;
-document.getElementById("plan-lanorma").hidden = !estLaNorma;
+  document.getElementById("ouvertures-lanorma").hidden = !estLaNorma;
+  document.getElementById("webcams-lanorma").hidden = !estLaNorma;
+  document.getElementById("plan-lanorma").hidden = !estLaNorma;
 
   const estVillard = nomNormalise === "villard-de-lans";
-document.getElementById("ouvertures-villard").hidden = !estVillard;
-document.getElementById("webcams-villard").hidden = !estVillard;
-document.getElementById("plan-villard").hidden = !estVillard;
+  document.getElementById("ouvertures-villard").hidden = !estVillard;
+  document.getElementById("webcams-villard").hidden = !estVillard;
+  document.getElementById("plan-villard").hidden = !estVillard;
 
   const estAussois = nomNormalise === "aussois";
-document.getElementById("ouvertures-aussois").hidden = !estAussois;
-document.getElementById("webcams-aussois").hidden = !estAussois;
-document.getElementById("plan-aussois").hidden = !estAussois;
+  document.getElementById("ouvertures-aussois").hidden = !estAussois;
+  document.getElementById("webcams-aussois").hidden = !estAussois;
+  document.getElementById("plan-aussois").hidden = !estAussois;
 
-  
   const estValDisere = nomNormalise === "val d'isère";
-document.getElementById("ouvertures-valdisere").hidden = !estValDisere;
-document.getElementById("webcams-valdisere").hidden = !estValDisere;
-document.getElementById("plan-valdisere").hidden = !estValDisere;
+  document.getElementById("ouvertures-valdisere").hidden = !estValDisere;
+  document.getElementById("webcams-valdisere").hidden = !estValDisere;
+  document.getElementById("plan-valdisere").hidden = !estValDisere;
 
   const estLesArcs = nomNormalise === "les arcs";
-document.getElementById("ouvertures-lesarcs").hidden = !estLesArcs;
-document.getElementById("webcams-lesarcs").hidden = !estLesArcs;
-document.getElementById("plan-lesarcs").hidden = !estLesArcs;
+  document.getElementById("ouvertures-lesarcs").hidden = !estLesArcs;
+  document.getElementById("webcams-lesarcs").hidden = !estLesArcs;
+  document.getElementById("plan-lesarcs").hidden = !estLesArcs;
 
   const estLaPlagne = nomNormalise === "la plagne";
-document.getElementById("ouvertures-laplagne").hidden = !estLaPlagne;
-document.getElementById("webcams-laplagne").hidden = !estLaPlagne;
-document.getElementById("plan-laplagne").hidden = !estLaPlagne;
+  document.getElementById("ouvertures-laplagne").hidden = !estLaPlagne;
+  document.getElementById("webcams-laplagne").hidden = !estLaPlagne;
+  document.getElementById("plan-laplagne").hidden = !estLaPlagne;
 
   const estValThorens = nomNormalise === "val thorens";
-document.getElementById("ouvertures-valthorens").hidden = !estValThorens;
-document.getElementById("webcams-valthorens").hidden = !estValThorens;
-document.getElementById("plan-valthorens").hidden = !estValThorens;
+  document.getElementById("ouvertures-valthorens").hidden = !estValThorens;
+  document.getElementById("webcams-valthorens").hidden = !estValThorens;
+  document.getElementById("plan-valthorens").hidden = !estValThorens;
 
   const estMeribel = nomNormalise === "méribel";
-document.getElementById("ouvertures-meribel").hidden = !estMeribel;
-document.getElementById("webcams-meribel").hidden = !estMeribel;
-document.getElementById("plan-meribel").hidden = !estMeribel;
+  document.getElementById("ouvertures-meribel").hidden = !estMeribel;
+  document.getElementById("webcams-meribel").hidden = !estMeribel;
+  document.getElementById("plan-meribel").hidden = !estMeribel;
 
   const estCourchevel = nomNormalise === "courchevel";
-document.getElementById("ouvertures-courchevel").hidden = !estCourchevel;
-document.getElementById("webcams-courchevel").hidden = !estCourchevel;
-document.getElementById("plan-courchevel").hidden = !estCourchevel;
+  document.getElementById("ouvertures-courchevel").hidden = !estCourchevel;
+  document.getElementById("webcams-courchevel").hidden = !estCourchevel;
+  document.getElementById("plan-courchevel").hidden = !estCourchevel;
 
   const estLesMenuires = nomNormalise === "les menuires";
-document.getElementById("ouvertures-menuires").hidden = !estLesMenuires;
-document.getElementById("webcams-menuires").hidden = !estLesMenuires;
-document.getElementById("plan-menuires").hidden = !estLesMenuires;
+  document.getElementById("ouvertures-menuires").hidden = !estLesMenuires;
+  document.getElementById("webcams-menuires").hidden = !estLesMenuires;
+  document.getElementById("plan-menuires").hidden = !estLesMenuires;
 
   const estLesSaisies = nomNormalise === "les saisies";
-document.getElementById("ouvertures-lessaisies").hidden = !estLesSaisies;
-document.getElementById("webcams-lessaisies").hidden = !estLesSaisies;
-document.getElementById("plan-lessaisies").hidden = !estLesSaisies;
+  document.getElementById("ouvertures-lessaisies").hidden = !estLesSaisies;
+  document.getElementById("webcams-lessaisies").hidden = !estLesSaisies;
+  document.getElementById("plan-lessaisies").hidden = !estLesSaisies;
 
   const estValCenis = nomNormalise === "val cenis";
-document.getElementById("ouvertures-valcenis").hidden = !estValCenis;
-document.getElementById("webcams-valcenis").hidden = !estValCenis;
-document.getElementById("plan-valcenis").hidden = !estValCenis;
-  
-  const est2Alpes = nom.trim().toLowerCase() === "les 2 alpes";
-document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
-document.getElementById("ouvertures-2alpes").hidden = !est2Alpes;
-document.getElementById("webcams-2alpes").hidden = !est2Alpes;
-document.getElementById("plan-2alpes").hidden = !est2Alpes;
+  document.getElementById("ouvertures-valcenis").hidden = !estValCenis;
+  document.getElementById("webcams-valcenis").hidden = !estValCenis;
+  document.getElementById("plan-valcenis").hidden = !estValCenis;
 
-const est7Laux = nom.trim().toLowerCase() === "les 7 laux";
-document.getElementById("enneigement-7laux").hidden = !est7Laux;
-document.getElementById("ouvertures-7laux").hidden = !est7Laux;
-document.getElementById("webcams-7laux").hidden = !est7Laux;
-document.getElementById("plan-7laux").hidden = !est7Laux;
+  const est2Alpes = nomNormalise === "les 2 alpes";
+  document.getElementById("enneigement-2alpes").hidden = !est2Alpes;
+  document.getElementById("ouvertures-2alpes").hidden = !est2Alpes;
+  document.getElementById("webcams-2alpes").hidden = !est2Alpes;
+  document.getElementById("plan-2alpes").hidden = !est2Alpes;
 
-document.getElementById("enneigement-chamrousse").hidden = !estChamrousse;
-document.getElementById("ouvertures-chamrousse").hidden = !estChamrousse;
-document.getElementById("webcams-chamrousse").hidden = !estChamrousse;
-document.getElementById("plan-chamrousse").hidden = !estChamrousse;
+  const est7Laux = nomNormalise === "les 7 laux";
+  document.getElementById("enneigement-7laux").hidden = !est7Laux;
+  document.getElementById("ouvertures-7laux").hidden = !est7Laux;
+  document.getElementById("webcams-7laux").hidden = !est7Laux;
+  document.getElementById("plan-7laux").hidden = !est7Laux;
 
-const bulletinsNeige = {
-  "val d'isère": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "les arcs": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "la plagne": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "val thorens": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "méribel": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "courchevel": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "les menuires": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "les saisies": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "val cenis": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "la norma": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "aussois": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "valloire": "https://www.skiinfo.fr/savoie/bulletin-neige",
-  "villard-de-lans": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/",
-  "autrans-méaudre": "https://www.autrans-meaudre.com/",
-};
+  document.getElementById("enneigement-chamrousse").hidden = !estChamrousse;
+  document.getElementById("ouvertures-chamrousse").hidden = !estChamrousse;
+  document.getElementById("webcams-chamrousse").hidden = !estChamrousse;
+  document.getElementById("plan-chamrousse").hidden = !estChamrousse;
 
-const articleNeige = document.getElementById("enneigement-autres");
-const lienNeige = document.getElementById("lien-enneigement");
-const titreNeige = document.getElementById("titre-enneigement");
+  const bulletinsNeige = {
+    "val d'isère": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "les arcs": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "la plagne": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "val thorens": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "méribel": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "courchevel": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "les menuires": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "les saisies": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "val cenis": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "la norma": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "aussois": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "valloire": "https://www.skiinfo.fr/savoie/bulletin-neige",
+    "villard-de-lans": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/",
+    "autrans-méaudre": "https://www.autrans-meaudre.com/"
+  };
 
-if (bulletinsNeige[nomNormalise]) {
-  articleNeige.hidden = false;
-  titreNeige.textContent = "❄️ Enneigement de " + nom;
-  lienNeige.href = bulletinsNeige[nomNormalise];
-}
+  const articleNeige = document.getElementById("enneigement-autres");
+  const lienNeige = document.getElementById("lien-enneigement");
+  const titreNeige = document.getElementById("titre-enneigement");
+
+  if (bulletinsNeige[nomNormalise]) {
+    articleNeige.hidden = false;
+    titreNeige.textContent = "❄️ Enneigement de " + nom;
+    lienNeige.href = bulletinsNeige[nomNormalise];
+  }
 
   // Coordonnées météo
-
-const stations = {
-  "tignes": { latitude: 45.468, longitude: 6.906 },
-  "chamrousse": { latitude: 45.127, longitude: 5.878 },
-  "les 2 alpes": { latitude: 45.007553, longitude: 6.121801 },
-  "les 7 laux": { latitude: 45.245316, longitude: 5.996428 },
-
-  "alpe d'huez": { latitude: 45.0900, longitude: 6.0700 },
-  "villard-de-lans": { latitude: 45.071, longitude: 5.551 },
-  "autrans-méaudre": { latitude: 45.175, longitude: 5.543 },
-
-  "val d'isère": { latitude: 45.448, longitude: 6.980 },
-  "les arcs": { latitude: 45.5717, longitude: 6.8078 },
-  "la plagne": { latitude: 45.5064, longitude: 6.6772 },
-  "val thorens": { latitude: 45.2981, longitude: 6.5800 },
-  "méribel": { latitude: 45.4011, longitude: 6.5656 },
-  "courchevel": { latitude: 45.4150, longitude: 6.6339 },
-  "les menuires": { latitude: 45.3236, longitude: 6.5375 },
-  "les saisies": { latitude: 45.7572, longitude: 6.5392 },
-  "val cenis": { latitude: 45.284, longitude: 6.880 },
-  "la norma": { latitude: 45.2017, longitude: 6.6969 },
-  "aussois": { latitude: 45.23209, longitude: 6.740536 },
-  "valloire": { latitude: 45.165, longitude: 6.429 },
-
-  "chamonix": { latitude: 45.9237, longitude: 6.8694 },
-  "megève": { latitude: 45.856, longitude: 6.617 },
-  "avoriaz": { latitude: 46.191715, longitude: 6.775475 },
-  "morzine": { latitude: 46.179, longitude: 6.709 },
-  "les gets": { latitude: 46.158, longitude: 6.668 },
-  "la clusaz": { latitude: 45.904, longitude: 6.423 },
-  "le grand-bornand": { latitude: 45.942, longitude: 6.428 },
-  "flaine": { latitude: 46.005, longitude: 6.696 },
-  "samoëns": { latitude: 46.083, longitude: 6.727 },
-
-  "serre chevalier": { latitude: 44.9444, longitude: 6.5667 },
-  "Montgenèvre": { latitude: 44.931, longitude: 6.724 },
-};
-
+  const stations = {
+    "tignes": { latitude: 45.468, longitude: 6.906 },
+    "chamrousse": { latitude: 45.127, longitude: 5.878 },
+    "les 2 alpes": { latitude: 45.007553, longitude: 6.121801 },
+    "les 7 laux": { latitude: 45.245316, longitude: 5.996428 },
+    "alpe d'huez": { latitude: 45.0900, longitude: 6.0700 },
+    "villard-de-lans": { latitude: 45.071, longitude: 5.551 },
+    "autrans-méaudre": { latitude: 45.175, longitude: 5.543 },
+    "val d'isère": { latitude: 45.448, longitude: 6.980 },
+    "les arcs": { latitude: 45.5717, longitude: 6.8078 },
+    "la plagne": { latitude: 45.5064, longitude: 6.6772 },
+    "val thorens": { latitude: 45.2981, longitude: 6.5800 },
+    "méribel": { latitude: 45.4011, longitude: 6.5656 },
+    "courchevel": { latitude: 45.4150, longitude: 6.6339 },
+    "les menuires": { latitude: 45.3236, longitude: 6.5375 },
+    "les saisies": { latitude: 45.7572, longitude: 6.5392 },
+    "val cenis": { latitude: 45.284, longitude: 6.880 },
+    "la norma": { latitude: 45.2017, longitude: 6.6969 },
+    "aussois": { latitude: 45.23209, longitude: 6.740536 },
+    "valloire": { latitude: 45.165, longitude: 6.429 },
+    "chamonix": { latitude: 45.9237, longitude: 6.8694 },
+    "megève": { latitude: 45.856, longitude: 6.617 },
+    "avoriaz": { latitude: 46.191715, longitude: 6.775475 },
+    "morzine": { latitude: 46.179, longitude: 6.709 },
+    "les gets": { latitude: 46.158, longitude: 6.668 },
+    "la clusaz": { latitude: 45.904, longitude: 6.423 },
+    "le grand-bornand": { latitude: 45.942, longitude: 6.428 },
+    "flaine": { latitude: 46.005, longitude: 6.696 },
+    "samoëns": { latitude: 46.083, longitude: 6.727 },
+    "serre chevalier": { latitude: 44.9444, longitude: 6.5667 },
+    "montgenèvre": { latitude: 44.931, longitude: 6.724 }
+  };
 
   const position = stations[nomNormalise];
   const meteo = document.getElementById("meteo");
@@ -1710,6 +1868,7 @@ const stations = {
 
   chargerMeteo();
 </script>
+
 <script>
   const followButton = document.getElementById("follow-button");
   const followMessage = document.getElementById("follow-message");
@@ -1791,7 +1950,9 @@ const stations = {
 
   verifierSuivi();
 </script>
+
 <p><a href="mentions-legales.html">Mentions légales</a></p>
 <p><a href="confidentialite.html">Politique de confidentialité</a></p>
+
 </body>
 </html>
