@@ -1,12 +1,46 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://infoski.infoski-alpes.workers.dev/</loc>
   </url>
   <url>
     <loc>https://infoski.infoski-alpes.workers.dev/comparateur.html</loc>
   </url>
-  <url>
-    <loc>https://infoski.infoski-alpes.workers.dev/station.html</loc>
-  </url>
+
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Les%202%20Alpes&amp;departement=Is%C3%A8re</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Alpe%20d'Huez&amp;departement=Is%C3%A8re</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Chamrousse&amp;departement=Is%C3%A8re</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Les%207%20Laux&amp;departement=Is%C3%A8re</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Villard-de-Lans&amp;departement=Is%C3%A8re</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Autrans-M%C3%A9audre&amp;departement=Is%C3%A8re</loc></url>
+
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Tignes&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Val%20d'Is%C3%A8re&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Les%20Arcs&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=La%20Plagne&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Val%20Thorens&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=M%C3%A9ribel&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Courchevel&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Les%20Menuires&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Les%20Saisies&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Val%20Cenis&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=La%20Norma&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Aussois&amp;departement=Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Valloire&amp;departement=Savoie</loc></url>
+
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Chamonix&amp;departement=Haute-Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Meg%C3%A8ve&amp;departement=Haute-Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Avoriaz&amp;departement=Haute-Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Morzine&amp;departement=Haute-Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Les%20Gets&amp;departement=Haute-Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=La%20Clusaz&amp;departement=Haute-Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Le%20Grand-Bornand&amp;departement=Haute-Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Flaine&amp;departement=Haute-Savoie</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Samo%C3%ABns&amp;departement=Haute-Savoie</loc></url>
+
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Serre%20Chevalier&amp;departement=Hautes-Alpes</loc></url>
+  <url><loc>https://infoski.infoski-alpes.workers.dev/station?nom=Montgen%C3%A8vre&amp;departement=Hautes-Alpes</loc></url>
+
 </urlset>
