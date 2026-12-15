@@ -165,9 +165,14 @@ carte.innerHTML = `
   <div class="station-contenu">
     <h3>${station.nom}</h3>
     <p class="station-departement">${station.departement}</p>
-    <p>Découvrez les informations de cette station.</p>
-<a href="station?nom=${encodeURIComponent(station.nom)}&departement=${encodeURIComponent(station.departement)}">      Voir la fiche →
-    </a>
+    <p>
+  Consultez la météo, l'enneigement et les webcams
+  de ${station.nom}, dans les ${station.departement}.
+</p>
+
+<a href="station?nom=${encodeURIComponent(station.nom)}&departement=${encodeURIComponent(station.departement)}">
+  Voir la météo et l'enneigement de ${station.nom} →
+</a>
   </div>
 `;
 
